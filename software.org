@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       A35C4A80-CAE0-4A11-8E0E-8DDB0AEEBD5A
+:END:
 #+title: Software
 
 - [[file:decentralized-message-protocol-idea.org]]

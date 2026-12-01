@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       D87B09C3-1D85-468F-BDED-7E7DC379F441
+:END:
 #+title: macOS
 
 - [[file:config-for-macos.org]]

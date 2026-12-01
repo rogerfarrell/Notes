@@ -10,9 +10,6 @@ to use strict markdown. This will disable support for all table styles.
 You can then re-enable table support for your desired style.
 
 * Example
-:PROPERTIES:
-:CUSTOM_ID: example
-:END:
 This will constrain Pandoc to only use grid tables.
 
 #+begin_src zsh

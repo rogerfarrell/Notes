@@ -1,8 +1,8 @@
+:PROPERTIES:
+:ID:       3D2CBC21-23DE-422A-9C99-158555912C25
+:END:
 #+title: Paschal greeting in Greek
-
-#+author: Digital Chant Stand, GOARCH,
-[[
-https://dcs.goarch.org/goa/dcs/h/s/2025/04/20/li/gr-en/index.html]]
+#+author: Digital Chant Stand, GOARCH, https://dcs.goarch.org/goa/dcs/h/s/2025/04/20/li/gr-en/index.html]]
 
 Χριστὸς ἀνέστη.\\
 /Christ is risen!/

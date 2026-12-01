@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       2CFBC703-BFD0-424C-88C0-5A9932C7C1C1
+:END:
 #+title: Simplest possible CSS dark mode
 
 The following three lines are all that is required to enable responsive

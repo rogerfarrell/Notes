@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       A4183073-C222-468B-B984-02AD70CA9997
+:END:
 #+title: Guide: replace spark plugs on a Toyota 2GR-FE
 
 #+author: Roger Farrell

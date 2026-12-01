@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       A7869D1A-E98D-4C56-B843-9B07309208B2
+:END:
 #+title: Typing
 
 - [[file:my-zsa-voyager-config.org]]

@@ -7,16 +7,10 @@ with my implementation philosophy for a given tool. This is a
 tremendously powerful pattern, but there is a trade-off:
 
 * Pros
-:PROPERTIES:
-:CUSTOM_ID: pros
-:END:
 - Potential efficiency gains
 - Less /behavioral boilerplate/[fn:1] in the process after setup
 
 * Cons
-:PROPERTIES:
-:CUSTOM_ID: cons
-:END:
 - I lose muscle memory and familiarity from manually setting things how
   I want every time.
 - Incremental deviation from native best-practices or intended use of

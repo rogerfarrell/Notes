@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       8621AB16-D8F0-4474-BAA9-48CD8837C372
+:END:
 #+title: Comparison of public key encryption and narrative unfolding
 
 Public key encryption works by using a public encryption key and a

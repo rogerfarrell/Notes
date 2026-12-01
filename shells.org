@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       E516AEED-B077-4DA5-A864-0E1156BA2663
+:END:
 #+title: Shells
 
 - [[file:why-clis-are-better-for-humans.org]]

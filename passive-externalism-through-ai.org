@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       A23A4283-7B21-41E4-A5D9-9C7F6C5D81CC
+:END:
 #+title: Passive externalism through AI
 
 The human mind is highly adaptable. Through practice, it may be trained

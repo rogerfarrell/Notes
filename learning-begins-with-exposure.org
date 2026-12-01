@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       8A49E6EF-D35F-4C6C-A425-BAD3804AEC02
+:END:
 #+title: Learning begins with exposure
 
 It seems to be a common assumption that learning begins with the

@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       0E09E54F-D0C6-4CC5-9291-D893B1464DEC
+:END:
 #+title: The tower of babel is a self referential totality
 
 #+begin_quote
@@ -9,13 +12,13 @@ Genesis 11:4
 #+end_quote
 
 Man was instructed to name the animals. God Himself named man. The
-builders' effort to self-name was an explicit attempt to be like God by
-displacing Him as the ordering principle of the cosmos.[fn:1] As the
-means of their unsanctioned ascent, the tower was an artificial totality
-whose top was man. The top reached into the heavens. It was intended to
-elevate man beyond the mortal plain into the divine realm. Of course,
-this was a fated endeavor. Mortal handiwork crumbles in the presence of
-true divinity:
-[[file:the-tower-of-babel-was-blown-down-by-the-winds-of-pentecost.org]].
+builders' effort to self-name was an explicit attempt to be like God
+by displacing Him as the ordering principle of the cosmos.[fn:1] As
+the means of their unsanctioned ascent, the tower was an artificial
+totality whose top was man. The top reached into the heavens. It was
+intended to elevate man beyond the mortal plain into the divine
+realm. Of course, this was a fated endeavor. Mortal handiwork crumbles
+in the presence of true divinity:
+[[id:05E4313B-D0AC-4306-94BE-1D3330E9D685]].
 
 [fn:1] This is the same pattern as the Numenorean war on Valinor.

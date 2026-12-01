@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       27F48493-DD93-43BF-9C7E-08A13D091CA3
+:END:
 #+TITLE: Emacs native backups
 
 By default, Emacs will save a backup file on first write of a file

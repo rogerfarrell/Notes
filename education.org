@@ -1,5 +1,8 @@
+:PROPERTIES:
+:ID:       BA37FB70-DCF5-40FA-8690-600D61615F54
+:END:
 #+title: Education
 
-- [[file:a-critique-of-critical-thinking.org]]
-- [[file:passive-externalism-through-ai.org]]
-- [[file:learning-begins-with-exposure.org]]
+- [[id:3075AEB4-402B-4E25-88EB-801E9135F187][A critique of critical thinking]]
+- [[id:A23A4283-7B21-41E4-A5D9-9C7F6C5D81CC][Passive externalism through AI]]
+- [[id:8A49E6EF-D35F-4C6C-A425-BAD3804AEC02][Learning begins with exposure]]

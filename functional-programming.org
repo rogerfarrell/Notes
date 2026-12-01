@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       E48231FB-10A0-4C59-B741-10503BF00BA6
+:END:
 #+title: Functional Programming
 
 - [[file:deriving-recursive-expressions.org]]

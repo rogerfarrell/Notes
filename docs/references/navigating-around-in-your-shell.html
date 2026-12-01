@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-09-18 Thu 14:13 -->
+<!-- 2026-12-01 Tue 00:34 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Navigating around in your shell</title>
@@ -57,6 +57,7 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -71,7 +72,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
+  pre.src-js:before { content: 'JavaScript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -203,12 +204,12 @@ The author shares many useful tips for navigating shell environments.
 Most of them were built-in. The following were particularly relevant to
 my interests.
 </p>
-<div id="outline-container-go-to-previous-directory" class="outline-2">
-<h2 id="go-to-previous-directory">Go to previous directory</h2>
-<div class="outline-text-2" id="text-go-to-previous-directory">
+<div id="outline-container-orgd0524f0" class="outline-2">
+<h2 id="orgd0524f0">Go to previous directory</h2>
+<div class="outline-text-2" id="text-orgd0524f0">
 <div class="org-src-container">
-<pre class="src src-zsh">cd -
-</pre>
+<pre class="src src-zsh"><code>cd -
+</code></pre>
 </div>
 
 <p>
@@ -216,28 +217,28 @@ This command takes you to the previously visited directory.
 </p>
 </div>
 </div>
-<div id="outline-container-use-globs" class="outline-2">
-<h2 id="use-globs">Use globs</h2>
-<div class="outline-text-2" id="text-use-globs">
+<div id="outline-container-org659d2a9" class="outline-2">
+<h2 id="org659d2a9">Use globs</h2>
+<div class="outline-text-2" id="text-org659d2a9">
 <p>
 Cut out large sections of long paths with globs. E.g.
 <code>~/Downloads/**/mynestedproject</code>.
 </p>
 </div>
 </div>
-<div id="outline-container-case-insensitivity-and-spellcheck" class="outline-2">
-<h2 id="case-insensitivity-and-spellcheck">Case-insensitivity and spellcheck</h2>
-<div class="outline-text-2" id="text-case-insensitivity-and-spellcheck">
+<div id="outline-container-org2a020ea" class="outline-2">
+<h2 id="org2a020ea">Case-insensitivity and spellcheck</h2>
+<div class="outline-text-2" id="text-org2a020ea">
 <div class="org-src-container">
-<pre class="src src-zsh">setopt nocaseglob # ignore case
+<pre class="src src-zsh"><code>setopt nocaseglob # ignore case
 setopt correct # correct spelling mistakes
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
-<div id="outline-container-pushd-and-popd" class="outline-2">
-<h2 id="pushd-and-popd"><code>pushd</code> and <code>popd</code></h2>
-<div class="outline-text-2" id="text-pushd-and-popd">
+<div id="outline-container-org7fc4b26" class="outline-2">
+<h2 id="org7fc4b26"><code>pushd</code> and <code>popd</code></h2>
+<div class="outline-text-2" id="text-org7fc4b26">
 <p>
 <code>pushd</code> is like <code>cd</code> but it adds the current directory to the directory
 stack prior to the change. You can use <code>popd</code> to navigate back to the
@@ -245,12 +246,12 @@ latest entry on the stack.
 </p>
 </div>
 </div>
-<div id="outline-container-create-custom-hashes" class="outline-2">
-<h2 id="create-custom-hashes">Create custom hashes</h2>
-<div class="outline-text-2" id="text-create-custom-hashes">
+<div id="outline-container-org281ca08" class="outline-2">
+<h2 id="org281ca08">Create custom hashes</h2>
+<div class="outline-text-2" id="text-org281ca08">
 <div class="org-src-container">
-<pre class="src src-zsh">hash -d yourprefixname=fullpath
-</pre>
+<pre class="src src-zsh"><code>hash -d yourprefixname=fullpath
+</code></pre>
 </div>
 
 <p>
@@ -259,17 +260,17 @@ paths. The author cited another source<sup><a id="fnr.1" class="footref" href="#
 </p>
 </div>
 </div>
-<div id="outline-container-cdpath" class="outline-2">
-<h2 id="cdpath"><code>CDPATH</code></h2>
-<div class="outline-text-2" id="text-cdpath">
+<div id="outline-container-orgef9e9f5" class="outline-2">
+<h2 id="orgef9e9f5"><code>CDPATH</code></h2>
+<div class="outline-text-2" id="text-orgef9e9f5">
 <p>
 The <code>CDPATH</code> envirionment variable can be set to add autocompletion and
 relative path navigation. For example:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-zsh">CDPATH+=$HOME/Downloads
-</pre>
+<pre class="src src-zsh"><code>CDPATH+=$HOME/Downloads
+</code></pre>
 </div>
 
 <p>
@@ -291,7 +292,7 @@ directory.
 </div></div>
 <div id="postamble" class="status">
 <p class="author">Author: <a href="https://blog.meain.io/2023/navigating-around-in-shell/">https://blog.meain.io/2023/navigating-around-in-shell/</a></p>
-<p class="date">Created: 2025-09-18 Thu 14:13</p>
+<p class="date">Created: 2026-12-01 Tue 00:34</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

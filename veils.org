@@ -1,7 +1,10 @@
+:PROPERTIES:
+:ID:       F4E697BB-38AD-44A0-A21E-0178CAFBC30B
+:END:
 #+title: Veils
 
-- [[file:how-to-go-beyond-the-veil.org]]
-- [[file:nakedness-is-the-body-unveiled.org]]
-- [[file:riddles-are-a-type-of-veil.org]]
-- [[file:veils-reveal-through-concealment.org]]
-- [[file:virtue-is-a-covering.org]]
+- [[id:AF1092CF-2EC3-4BF8-914F-3D0ABCB83FF3][How to go beyond the veil]]
+- [[id:FBA65861-6C3D-4240-B2E2-EEBA738AD663][Nakedness is the body unveiled]]
+- [[id:1943A9B1-9B71-4C43-813C-6B9DAB8367C0][Riddles are a type of veil]]
+- [[id:F7A342DD-FF0D-4AE6-B5CF-286A2B82F579][Veils reveal through concealment]]
+- [[id:231DC4DA-D175-4D51-B431-2D688D500538][Virtue is a covering]]

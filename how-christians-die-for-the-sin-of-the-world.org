@@ -1,11 +1,12 @@
+:PROPERTIES:
+:ID:       13B1D371-C8DA-44A0-BDFC-72C26B3461B8
+:END:
 #+title: How Christians die for the sin of the world
 
 Christ heals humanity by sharing our death. In so doing, He undoes the
-power of death. As members of His body,
-[[file:christians-should-advance-the-kingdom-of-heaven.org][Christians are
-to help advance the Kingdom of heaven.]] We accomplish this by sharing
-in His suffering, taking up our own
-crosses.[fn:1][fn:2][fn:3][fn:4][fn:5]
+power of death. As members of His body, [[id:FC8E4949-9965-43D7-8DCD-FE6CB6BD91C3][Christians are to help advance
+the Kingdom of heaven.]] We accomplish this by sharing in His suffering,
+taking up our own crosses.[fn:1][fn:2][fn:3][fn:4][fn:5]
 
 The suffering and death of the saints perpetuates the breaking of
 death's power. Telemachus exemplified this principle in his martyrdom.
@@ -24,5 +25,4 @@ bloodlust of the gladiatorial games.[fn:6]
 [fn:5] *Colossians 1:24--26:* Paul is filling up what is lacking in
        Christ's afflictions
 
-[fn:6] [[file:references/ecclesiastical-history.org][Ecclesiastical
-       History]] by Thodoretus (Bishop of Cyrus)
+[fn:6] [[id:45B7DF50-50FD-46DF-A145-99A5DC99E8AF][Ecclesiastical History]] by Thodoretus (Bishop of Cyrus)

@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       4C93AD5F-C4C5-4011-A4E9-90B5E7D2F8C2
+:END:
 #+title: Reference notes are important for Vim help docs
 
 Initially, I made the mistake of referencing the Vim's help docs

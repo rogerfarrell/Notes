@@ -1,7 +1,11 @@
+:PROPERTIES:
+:ID:       D67C462D-80C3-474E-A79B-075762F2403E
+:END:
 #+TITLE: Learning log
 #+STARTUP: overview
 #+OPTIONS: toc:nil num:nil prop:Cite
 #+COLUMNS: %TIMESTAMP_IA(time) %125ITEM(entry) %75Cite(citation)
+
 * Monads explained in the context of Guix
 :PROPERTIES:
 :Cite: [[https://guix.gnu.org/blog/2023/dissecting-guix-part-2-the-store-monad/]]
@@ -172,6 +176,7 @@
 * It is possible to do REPL testing for Guile scripts.
 :PROPERTIES:
 :Cite: [[https://box.matto.nl/start-guile-shell-script-that-listens-on-a-port-for-repl-client.html]]
+:ID:       0FEEF5CD-F82B-4445-8312-38AE7677C60C
 :END:
 [2026-06-28]
 * Elisp has some handy tools for scheduling jobs.

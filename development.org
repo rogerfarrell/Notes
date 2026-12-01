@@ -1,7 +1,10 @@
+:PROPERTIES:
+:ID:       0964BB1B-00F1-49FB-B441-6F7A4F82FB89
+:END:
 #+title: Development
 
-- [[file:flag-external-links-with-css.org]]
-- [[file:functional-programming.org]]
-- [[file:simplest-possible-css-dark-mode.org]]
-- [[file:vim.org]]
-  - [[file:prowse-a-vim-plugin-for-surfing-the-web-as-markdown.org]]
+- [[id:71058218-3516-45F0-9846-741B6512B966][Flag external links with css]] 
+- [[id:E48231FB-10A0-4C59-B741-10503BF00BA6][Functional Programming]]
+- [[id:2CFBC703-BFD0-424C-88C0-5A9932C7C1C1][Simplest possible CSS dark mode]] 
+- [[id:FE918CAF-6A8D-42AF-899F-E20A242118AC][Vim]] 
+  - [[id:68CBFDEE-5429-4B3F-8763-7AD2ED4298C2][Prowse, a Vim plugin for surfing the web as markdown]] 

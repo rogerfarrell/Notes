@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       FE918CAF-6A8D-42AF-899F-E20A242118AC
+:END:
 #+title: Vim
 
 - [[file:avoiding-visual-mode-in-vim.org]]

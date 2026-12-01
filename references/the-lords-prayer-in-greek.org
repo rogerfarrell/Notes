@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       79B7B4B3-3C75-419D-8428-BC435144E646
+:END:
 #+title: The Lord's Prayer in Greek
 #+author: [[https://wikisource.org/wiki/Πάτερ_ἡμῶν]]
 

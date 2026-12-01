@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       D0A03BA0-F4DC-4279-B8F7-D3FD43EAADB0
+:END:
 #+title: History is a narrative of communal impressions
 
 - History is narrative composed of communal impressions of past

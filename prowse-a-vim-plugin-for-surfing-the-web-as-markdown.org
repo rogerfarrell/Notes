@@ -1,9 +1,9 @@
+:PROPERTIES:
+:ID:       68CBFDEE-5429-4B3F-8763-7AD2ED4298C2
+:END:
 #+title: Prowse, a Vim plugin for surfing the web as markdown
 
 * Prowse, a Vim plugin for surfing the web as markdown
-:PROPERTIES:
-:CUSTOM_ID: prowse-a-vim-plugin-for-surfing-the-web-as-markdown
-:END:
 The modern web is bloated and over-glamorous. In an effort to simplify
 my web browsing, I experimented with TUI browsers such as
 [[https://lynx.invisible-island.net][Lynx]] and

@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       B6A50340-369E-45E6-BFBB-F8179FFE9AAF
+:END:
 #+title: The great folgezettel debate
 
 The folgezettel debate is messy and inconclusive. It seems to be about

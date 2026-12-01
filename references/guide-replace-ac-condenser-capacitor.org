@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       89265E94-0EB8-47B9-ADB1-11F2E858F752
+:END:
 #+title: Guide: replace AC condenser capacitor
 
 #+author: Roger Farrell

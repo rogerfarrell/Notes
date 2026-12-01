@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       D6EA5200-4063-4368-AC38-45611D5F24CB
+:END:
 #+TITLE: Quick notes with org capture
 
 =org-capture= is the best native tool for low-friction note taking in

@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       90F6EC14-1D84-402F-BAA4-3230EA3CB14D
+:END:
 #+title: Separation of Church and state is incompatible with state
 religion
 

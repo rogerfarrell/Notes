@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       3075AEB4-402B-4E25-88EB-801E9135F187
+:END:
 #+title: A critique of critical thinking
 
 While critical thinking has a neutral definition,[fn:1] the term carries

@@ -14,9 +14,6 @@ sumTo n = n + sumTo (n - 1)
 #+end_src
 
 * Deriving the recurrence relation
-:PROPERTIES:
-:CUSTOM_ID: deriving-the-recurrence-relation
-:END:
 #+begin_src haskell
 sumTo n = n + sumTo (n - 1)
 #+end_src
@@ -33,9 +30,6 @@ problem by adding the final step. In this case, we add =n= to
 =sumTo (n - 1)=
 
 * Finding the base cases
-:PROPERTIES:
-:CUSTOM_ID: finding-the-base-cases
-:END:
 #+begin_src haskell
 -- the base case
 sumTo 0 = 0
@@ -48,5 +42,4 @@ and all previous non-negative integers (there are none) is 0.
 
 --------------
 
-- [[https://medium.com/@mukhopadhyaypushan42/how-to-solve-any-recursion-problem-master-of-solving-recursion-problems-7d55496a450a][How
-  to solve any recursion problem]]
+- [[https://medium.com/@mukhopadhyaypushan42/how-to-solve-any-recursion-problem-master-of-solving-recursion-problems-7d55496a450a][How to solve any recusion problem]]

@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       0A250F0E-0412-448B-A4A5-2CFE0BAE4944
+:END:
 #+title: Existence as sacrifice
 
 For an identity to exist (participate in being), it must sacrifice
@@ -7,7 +10,6 @@ happens in two parts:
 1. It must submit itself /upward/ to a higher identity. (This we call
    /offering up/.)
 2. It must give of itself /downward/ to those things which partake of
-   its own identity. (This we call
-   /[[file:creation-is-judged-by-its-fruit.org][bearing fruit]]/.)
+   its own identity. (This we call /[[id:003DDC56-4CCC-465E-8997-AAF6CF6C1A99][bearing fruit]]/.)
 
 [fn:1] Jonathan Pageau at the Symbolic World Summit

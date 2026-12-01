@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       A0EFA75A-08D9-4A5E-A247-B2E56A45E8CC
+:END:
 #+title: =:cdo= vs =:cfdo=
 
 #+author: Stack Overflow,

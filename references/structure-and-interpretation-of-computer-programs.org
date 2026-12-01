@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       EFDE0B0A-2E39-48BB-8242-8C4DC500393A
+:END:
 #+TITLE: Structure and Interpretation of Computer Programs
 
 by Harold Abelson and Gerald Jay Sussman, with Julie Sussman
