@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-01-22 Thu 22:46 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Guide: Batch convert PDFs to JPGs</title>
@@ -57,6 +57,7 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -71,7 +72,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
+  pre.src-js:before { content: 'JavaScript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -220,7 +221,7 @@ transparent parts of the image may appear as other colors.<sup><a id="fnr.2" cla
 </p>
 
 <div class="org-src-container">
-<pre class="src src-bash">magick -verbose \
+<pre class="src src-bash"><code>magick -verbose \
        -density 300 \
        input.pdf \
        -background white \
@@ -229,7 +230,7 @@ transparent parts of the image may appear as other colors.<sup><a id="fnr.2" cla
        -quality 100 \
        -flatten \
        output-f-lg.jpg
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -237,8 +238,8 @@ I also typically want a 600px wide version of every image:<sup><a id="fnr.3" cla
 </p>
 
 <div class="org-src-container">
-<pre class="src src-bash">magick input-f-lg.jpg -resize 600 output-f-sm.jpg
-</pre>
+<pre class="src src-bash"><code>magick input-f-lg.jpg -resize 600 output-f-sm.jpg
+</code></pre>
 </div>
 <div id="footnotes">
 <h2 class="footnotes">Footnotes: </h2>
@@ -267,7 +268,7 @@ Overflow thread:
 </div></div>
 <div id="postamble" class="status">
 <p class="author">Author: Roger Farrell</p>
-<p class="date">Created: 2026-01-22 Thu 22:46</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

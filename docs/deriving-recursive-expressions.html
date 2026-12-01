@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-01 Tue 00:34 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Deriving recursive expressions</title>
@@ -216,9 +216,9 @@ sumTo 0 = 0
 sumTo n = n + sumTo (n - 1)
 </code></pre>
 </div>
-<div id="outline-container-orgf5238f4" class="outline-2">
-<h2 id="orgf5238f4">Deriving the recurrence relation</h2>
-<div class="outline-text-2" id="text-orgf5238f4">
+<div id="outline-container-orgdea4a6d" class="outline-2">
+<h2 id="orgdea4a6d">Deriving the recurrence relation</h2>
+<div class="outline-text-2" id="text-orgdea4a6d">
 <div class="org-src-container">
 <pre class="src src-haskell"><code>sumTo n = n + sumTo (n - 1)
 </code></pre>
@@ -240,9 +240,9 @@ problem by adding the final step. In this case, we add <code>n</code> to
 </p>
 </div>
 </div>
-<div id="outline-container-org85d3b96" class="outline-2">
-<h2 id="org85d3b96">Finding the base cases</h2>
-<div class="outline-text-2" id="text-org85d3b96">
+<div id="outline-container-orgfbd6d6c" class="outline-2">
+<h2 id="orgfbd6d6c">Finding the base cases</h2>
+<div class="outline-text-2" id="text-orgfbd6d6c">
 <div class="org-src-container">
 <pre class="src src-haskell"><code>-- the base case
 sumTo 0 = 0
@@ -266,7 +266,7 @@ and all previous non-negative integers (there are none) is 0.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Roger Farrell</p>
-<p class="date">Created: 2026-12-01 Tue 00:34</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

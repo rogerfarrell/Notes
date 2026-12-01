@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-09-18 Thu 14:13 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Running Pandoc on a selection within a file in Vim</title>
@@ -57,6 +57,7 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -71,7 +72,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
+  pre.src-js:before { content: 'JavaScript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -213,14 +214,14 @@ table:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-markdown">| Column A | Column B | Column C |
+<pre class="src src-markdown"><code>| Column A | Column B | Column C |
 |----------|----------|----------|
 | Data 1   | Stuff    | Things   |
 | Data 2   | More     | Whatever |
 | Meh      | IDK      | ¯\_(ツ)_/¯ |
 | Yep      | Lazy     | Didn't even align this |
 | ???      | ...      | Table auto-generated probably |
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -228,8 +229,8 @@ You could select this table in visual mode and then run this command:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-vim">:'&lt;,'&gt;! pandoc -t markdown_strict+grid_tables
-</pre>
+<pre class="src src-vim"><code>:'&lt;,'&gt;! pandoc -t markdown_strict+grid_tables
+</code></pre>
 </div>
 
 <ul class="org-ul">
@@ -245,7 +246,7 @@ Here is the result:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-markdown">+----------+----------+-------------------------------+
+<pre class="src src-markdown"><code>+----------+----------+-------------------------------+
 | Column A | Column B | Column C                      |
 +==========+==========+===============================+
 | Data 1   | Stuff    | Things                        |
@@ -258,7 +259,7 @@ Here is the result:
 +----------+----------+-------------------------------+
 | ???      | …        | Table auto-generated probably |
 +----------+----------+-------------------------------+
-</pre>
+</code></pre>
 </div>
 <div id="footnotes">
 <h2 class="footnotes">Footnotes: </h2>
@@ -275,7 +276,7 @@ table styles.
 </div></div>
 <div id="postamble" class="status">
 <p class="author">Author: Roger Farrell</p>
-<p class="date">Created: 2025-09-18 Thu 14:13</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

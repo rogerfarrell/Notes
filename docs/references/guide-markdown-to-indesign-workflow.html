@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-09-18 Thu 14:13 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Guide: Markdown-to-InDesign workflow</title>
@@ -57,6 +57,7 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -71,7 +72,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
+  pre.src-js:before { content: 'JavaScript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -217,10 +218,10 @@ Pandoc supports fenced divs with the following syntax.<sup><a id="fnr.1" class="
 </p>
 
 <div class="org-src-container">
-<pre class="src src-markdown">``` {some attributes}
+<pre class="src src-markdown"><code>``` {some attributes}
 I am inside a div.
 ```
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -228,8 +229,8 @@ Similarly, spans are supported like this:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-markdown">[I am a span.]{some attributes}
-</pre>
+<pre class="src src-markdown"><code>[I am a span.]{some attributes}
+</code></pre>
 </div>
 </div>
 </div>
@@ -241,10 +242,10 @@ Custom styles can be set as attributes for fenced divs and spans.<sup><a id="fnr
 </p>
 
 <div class="org-src-container">
-<pre class="src src-markdown">``` {custom-style="myParagraphStyle"}
+<pre class="src src-markdown"><code>``` {custom-style="myParagraphStyle"}
 I am a paragraph. I have a special [character style.]{custom-style="myCharacterStyle"}
 ```
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -261,8 +262,8 @@ resemble well-organized CSS selectors.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-zsh">pandoc manuscript.md --standalone --output=manuscript.icml
-</pre>
+<pre class="src src-zsh"><code>pandoc manuscript.md --standalone --output=manuscript.icml
+</code></pre>
 </div>
 
 <p>
@@ -302,7 +303,7 @@ InDesign.
 </div></div>
 <div id="postamble" class="status">
 <p class="author">Author: Roger Farrell</p>
-<p class="date">Created: 2025-09-18 Thu 14:13</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

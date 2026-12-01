@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-03-06 Fri 17:05 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Bash scripting cheatsheet</title>
@@ -57,6 +57,7 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -71,7 +72,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
+  pre.src-js:before { content: 'JavaScript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -223,11 +224,11 @@ This is a quick reference to getting started with Bash scripting.
 <h3 id="example">Example</h3>
 <div class="outline-text-3" id="text-example">
 <div class="org-src-container">
-<pre class="src src-language-bash">#!/usr/bin/env bash
+<pre class="src src-language-bash"><code>#!/usr/bin/env bash
 
 name="John"
 echo "Hello $name!"
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -235,11 +236,11 @@ echo "Hello $name!"
 <h3 id="variables">Variables</h3>
 <div class="outline-text-3" id="text-variables">
 <div class="org-src-container">
-<pre class="src src-language-bash">name="John"
+<pre class="src src-language-bash"><code>name="John"
 echo $name  # see below
 echo "$name"
 echo "${name}!"
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -248,10 +249,10 @@ or command fragments.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">wildcard="*.txt"
+<pre class="src src-language-bash"><code>wildcard="*.txt"
 options="iv"
 cp -$options $wildcard /tmp
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -259,10 +260,10 @@ cp -$options $wildcard /tmp
 <h3 id="string-quotes">String quotes</h3>
 <div class="outline-text-3" id="text-string-quotes">
 <div class="org-src-container">
-<pre class="src src-language-bash">name="John"
+<pre class="src src-language-bash"><code>name="John"
 echo "Hi $name"  #=&gt; Hi John
 echo 'Hi $name'  #=&gt; Hi $name
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -270,10 +271,10 @@ echo 'Hi $name'  #=&gt; Hi $name
 <h3 id="shell-execution">Shell execution</h3>
 <div class="outline-text-3" id="text-shell-execution">
 <div class="org-src-container">
-<pre class="src src-language-bash">echo "I'm in $(pwd)"
+<pre class="src src-language-bash"><code>echo "I'm in $(pwd)"
 echo "I'm in `pwd`"  # obsolescent
 # Same
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -286,9 +287,9 @@ See
 <h3 id="conditional-execution">Conditional execution</h3>
 <div class="outline-text-3" id="text-conditional-execution">
 <div class="org-src-container">
-<pre class="src src-language-bash">git commit &amp;&amp; git push
+<pre class="src src-language-bash"><code>git commit &amp;&amp; git push
 git commit || echo "Commit failed"
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -296,12 +297,12 @@ git commit || echo "Commit failed"
 <h3 id="functions-example">Functions</h3>
 <div class="outline-text-3" id="text-functions-example">
 <div class="org-src-container">
-<pre class="src src-language-bash">get_name() {
+<pre class="src src-language-bash"><code>get_name() {
   echo "John"
 }
 
 echo "You are $(get_name)"
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -313,12 +314,12 @@ See: <a href="#functions">Functions</a>
 <h3 id="conditionals-example">Conditionals</h3>
 <div class="outline-text-3" id="text-conditionals-example">
 <div class="org-src-container">
-<pre class="src src-language-bash">if [[ -z "$string" ]]; then
+<pre class="src src-language-bash"><code>if [[ -z "$string" ]]; then
   echo "String is empty"
 elif [[ -n "$string" ]]; then
   echo "String is not empty"
 fi
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -330,9 +331,9 @@ See: <a href="#conditionals">Conditionals</a>
 <h3 id="strict-mode">Strict mode</h3>
 <div class="outline-text-3" id="text-strict-mode">
 <div class="org-src-container">
-<pre class="src src-language-bash">set -euo pipefail
+<pre class="src src-language-bash"><code>set -euo pipefail
 IFS=$'\n\t'
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -345,8 +346,8 @@ See:
 <h3 id="brace-expansion">Brace expansion</h3>
 <div class="outline-text-3" id="text-brace-expansion">
 <div class="org-src-container">
-<pre class="src src-language-bash">echo {A,B}.js
-</pre>
+<pre class="src src-language-bash"><code>echo {A,B}.js
+</code></pre>
 </div>
 
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
@@ -401,7 +402,7 @@ See:
 <h3 id="basics">Basics</h3>
 <div class="outline-text-3" id="text-basics">
 <div class="org-src-container">
-<pre class="src src-language-bash">name="John"
+<pre class="src src-language-bash"><code>name="John"
 echo "${name}"
 echo "${name/J/j}"    #=&gt; "john" (substitution)
 echo "${name:0:2}"    #=&gt; "Jo" (slicing)
@@ -410,13 +411,13 @@ echo "${name::-1}"    #=&gt; "Joh" (slicing)
 echo "${name:(-1)}"   #=&gt; "n" (slicing from right)
 echo "${name:(-2):1}" #=&gt; "h" (slicing from right)
 echo "${food:-Cake}"  #=&gt; $food or "Cake"
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">length=2
+<pre class="src src-language-bash"><code>length=2
 echo "${name:0:length}"  #=&gt; "Jo"
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -425,7 +426,7 @@ See:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">str="/path/to/foo.cpp"
+<pre class="src src-language-bash"><code>str="/path/to/foo.cpp"
 echo "${str%.cpp}"    # /path/to/foo
 echo "${str%.cpp}.o"  # /path/to/foo.o
 echo "${str%/*}"      # /path/to
@@ -437,22 +438,22 @@ echo "${str#*/}"      # path/to/foo.cpp
 echo "${str##*/}"     # foo.cpp
 
 echo "${str/foo/bar}" # /path/to/bar.cpp
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">str="Hello world"
+<pre class="src src-language-bash"><code>str="Hello world"
 echo "${str:6:5}"    # "world"
 echo "${str: -5:5}"  # "world"
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">src="/path/to/foo.cpp"
+<pre class="src src-language-bash"><code>src="/path/to/foo.cpp"
 base=${src##*/}   #=&gt; "foo.cpp" (basepath)
 dir=${src%$base}  #=&gt; "/path/to/" (dirpath)
 dir=${src%/*}     #=&gt; "/path/to" (dirpath)
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -460,11 +461,11 @@ dir=${src%/*}     #=&gt; "/path/to" (dirpath)
 <h3 id="prefix-name-expansion">Prefix name expansion</h3>
 <div class="outline-text-3" id="text-prefix-name-expansion">
 <div class="org-src-container">
-<pre class="src src-language-bash">prefix_a=one
+<pre class="src src-language-bash"><code>prefix_a=one
 prefix_b=two
 echo ${!prefix_*}  # all variables names starting with `prefix_`
 prefix_a prefix_b
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -472,11 +473,11 @@ prefix_a prefix_b
 <h3 id="indirection">Indirection</h3>
 <div class="outline-text-3" id="text-indirection">
 <div class="org-src-container">
-<pre class="src src-language-bash">name=joe
+<pre class="src src-language-bash"><code>name=joe
 pointer=name
 echo ${!pointer}
 joe
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -555,17 +556,17 @@ joe
 <h3 id="comments">Comments</h3>
 <div class="outline-text-3" id="text-comments">
 <div class="org-src-container">
-<pre class="src src-language-bash"># Single line comment
-</pre>
+<pre class="src src-language-bash"><code># Single line comment
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">: '
+<pre class="src src-language-bash"><code>: '
 This is a
 multi line
 comment
 '
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -630,14 +631,14 @@ comment
 <h3 id="manipulation">Manipulation</h3>
 <div class="outline-text-3" id="text-manipulation">
 <div class="org-src-container">
-<pre class="src src-language-bash">str="HELLO WORLD!"
+<pre class="src src-language-bash"><code>str="HELLO WORLD!"
 echo "${str,}"   #=&gt; "hELLO WORLD!" (lowercase 1st letter)
 echo "${str,,}"  #=&gt; "hello world!" (all lowercase)
 
 str="hello world!"
 echo "${str^}"   #=&gt; "Hello world!" (uppercase 1st letter)
 echo "${str^^}"  #=&gt; "HELLO WORLD!" (all uppercase)
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -696,10 +697,10 @@ expands to <code>val</code> if unset otherwise <code>$foo</code>.
 <h3 id="basic-for-loop">Basic for loop</h3>
 <div class="outline-text-3" id="text-basic-for-loop">
 <div class="org-src-container">
-<pre class="src src-language-bash">for i in /etc/rc.*; do
+<pre class="src src-language-bash"><code>for i in /etc/rc.*; do
   echo "$i"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -707,10 +708,10 @@ done
 <h3 id="c-like-for-loop">C-like for loop</h3>
 <div class="outline-text-3" id="text-c-like-for-loop">
 <div class="org-src-container">
-<pre class="src src-language-bash">for ((i = 0 ; i &lt; 100 ; i++)); do
+<pre class="src src-language-bash"><code>for ((i = 0 ; i &lt; 100 ; i++)); do
   echo "$i"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -718,20 +719,20 @@ done
 <h3 id="ranges">Ranges</h3>
 <div class="outline-text-3" id="text-ranges">
 <div class="org-src-container">
-<pre class="src src-language-bash">for i in {1..5}; do
+<pre class="src src-language-bash"><code>for i in {1..5}; do
     echo "Welcome $i"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 <div id="outline-container-with-step-size" class="outline-4">
 <h4 id="with-step-size">With step size</h4>
 <div class="outline-text-4" id="text-with-step-size">
 <div class="org-src-container">
-<pre class="src src-language-bash">for i in {5..50..5}; do
+<pre class="src src-language-bash"><code>for i in {5..50..5}; do
     echo "Welcome $i"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -740,10 +741,10 @@ done
 <h3 id="reading-lines">Reading lines</h3>
 <div class="outline-text-3" id="text-reading-lines">
 <div class="org-src-container">
-<pre class="src src-language-bash">while read -r line; do
+<pre class="src src-language-bash"><code>while read -r line; do
   echo "$line"
 done &lt;file.txt
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -751,10 +752,10 @@ done &lt;file.txt
 <h3 id="forever">Forever</h3>
 <div class="outline-text-3" id="text-forever">
 <div class="org-src-container">
-<pre class="src src-language-bash">while true; do
+<pre class="src src-language-bash"><code>while true; do
   ···
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -767,23 +768,23 @@ done
 <h3 id="defining-functions">Defining functions</h3>
 <div class="outline-text-3" id="text-defining-functions">
 <div class="org-src-container">
-<pre class="src src-language-bash">myfunc() {
+<pre class="src src-language-bash"><code>myfunc() {
     echo "hello $1"
 }
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash"># Same as above (alternate syntax)
+<pre class="src src-language-bash"><code># Same as above (alternate syntax)
 function myfunc {
     echo "hello $1"
 }
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">myfunc "John"
-</pre>
+<pre class="src src-language-bash"><code>myfunc "John"
+</code></pre>
 </div>
 </div>
 </div>
@@ -791,16 +792,16 @@ function myfunc {
 <h3 id="returning-values">Returning values</h3>
 <div class="outline-text-3" id="text-returning-values">
 <div class="org-src-container">
-<pre class="src src-language-bash">myfunc() {
+<pre class="src src-language-bash"><code>myfunc() {
     local myresult='some value'
     echo "$myresult"
 }
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">result=$(myfunc)
-</pre>
+<pre class="src src-language-bash"><code>result=$(myfunc)
+</code></pre>
 </div>
 </div>
 </div>
@@ -808,19 +809,19 @@ function myfunc {
 <h3 id="raising-errors">Raising errors</h3>
 <div class="outline-text-3" id="text-raising-errors">
 <div class="org-src-container">
-<pre class="src src-language-bash">myfunc() {
+<pre class="src src-language-bash"><code>myfunc() {
   return 1
 }
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">if myfunc; then
+<pre class="src src-language-bash"><code>if myfunc; then
   echo "success"
 else
   echo "failure"
 fi
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1008,7 +1009,7 @@ see examples.
 
 <tr>
 <td class="org-left">=[[ X</td>
-<td class="org-left">&#xa0;</td>
+<td class="org-left">&nbsp;</td>
 <td class="org-left">Y ]]=</td>
 <td class="org-left">Or</td>
 </tr>
@@ -1097,7 +1098,7 @@ see examples.
 <h3 id="example-1">Example</h3>
 <div class="outline-text-3" id="text-example-1">
 <div class="org-src-container">
-<pre class="src src-language-bash"># String
+<pre class="src src-language-bash"><code># String
 if [[ -z "$string" ]]; then
   echo "String is empty"
 elif [[ -n "$string" ]]; then
@@ -1105,41 +1106,41 @@ elif [[ -n "$string" ]]; then
 else
   echo "This never happens"
 fi
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash"># Combinations
+<pre class="src src-language-bash"><code># Combinations
 if [[ X &amp;&amp; Y ]]; then
   ...
 fi
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash"># Equal
+<pre class="src src-language-bash"><code># Equal
 if [[ "$A" == "$B" ]]
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash"># Regex
+<pre class="src src-language-bash"><code># Regex
 if [[ "A" =~ . ]]
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">if (( $a &lt; $b )); then
+<pre class="src src-language-bash"><code>if (( $a &lt; $b )); then
    echo "$a is smaller than $b"
 fi
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">if [[ -e "file.txt" ]]; then
+<pre class="src src-language-bash"><code>if [[ -e "file.txt" ]]; then
   echo "file exists"
 fi
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1152,15 +1153,15 @@ fi
 <h3 id="defining-arrays">Defining arrays</h3>
 <div class="outline-text-3" id="text-defining-arrays">
 <div class="org-src-container">
-<pre class="src src-language-bash">Fruits=('Apple' 'Banana' 'Orange')
-</pre>
+<pre class="src src-language-bash"><code>Fruits=('Apple' 'Banana' 'Orange')
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">Fruits[0]="Apple"
+<pre class="src src-language-bash"><code>Fruits[0]="Apple"
 Fruits[1]="Banana"
 Fruits[2]="Orange"
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1168,7 +1169,7 @@ Fruits[2]="Orange"
 <h3 id="working-with-arrays">Working with arrays</h3>
 <div class="outline-text-3" id="text-working-with-arrays">
 <div class="org-src-container">
-<pre class="src src-language-bash">echo "${Fruits[0]}"           # Element #0
+<pre class="src src-language-bash"><code>echo "${Fruits[0]}"           # Element #0
 echo "${Fruits[-1]}"          # Last element
 echo "${Fruits[@]}"           # All elements, space-separated
 echo "${#Fruits[@]}"          # Number of elements
@@ -1176,7 +1177,7 @@ echo "${#Fruits}"             # String length of the 1st element
 echo "${#Fruits[3]}"          # String length of the Nth element
 echo "${Fruits[@]:3:2}"       # Range (from position 3, length 2)
 echo "${!Fruits[@]}"          # Keys of all elements, space-separated
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1184,14 +1185,14 @@ echo "${!Fruits[@]}"          # Keys of all elements, space-separated
 <h3 id="operations">Operations</h3>
 <div class="outline-text-3" id="text-operations">
 <div class="org-src-container">
-<pre class="src src-language-bash">Fruits=("${Fruits[@]}" "Watermelon")    # Push
+<pre class="src src-language-bash"><code>Fruits=("${Fruits[@]}" "Watermelon")    # Push
 Fruits+=('Watermelon')                  # Also Push
 Fruits=( "${Fruits[@]/Ap*/}" )          # Remove by regex match
 unset Fruits[2]                         # Remove one item
 Fruits=("${Fruits[@]}")                 # Duplicate
 Fruits=("${Fruits[@]}" "${Veggies[@]}") # Concatenate
 words=($(&lt; datafile))                   # From file (split by IFS)
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1199,10 +1200,10 @@ words=($(&lt; datafile))                   # From file (split by IFS)
 <h3 id="iteration">Iteration</h3>
 <div class="outline-text-3" id="text-iteration">
 <div class="org-src-container">
-<pre class="src src-language-bash">for i in "${arrayName[@]}"; do
+<pre class="src src-language-bash"><code>for i in "${arrayName[@]}"; do
   echo "$i"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1215,16 +1216,16 @@ done
 <h3 id="defining">Defining</h3>
 <div class="outline-text-3" id="text-defining">
 <div class="org-src-container">
-<pre class="src src-language-bash">declare -A sounds
-</pre>
+<pre class="src src-language-bash"><code>declare -A sounds
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">sounds[dog]="bark"
+<pre class="src src-language-bash"><code>sounds[dog]="bark"
 sounds[cow]="moo"
 sounds[bird]="tweet"
 sounds[wolf]="howl"
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -1236,12 +1237,12 @@ Declares <code>sound</code> as a Dictionary object (aka associative array).
 <h3 id="working-with-dictionaries">Working with dictionaries</h3>
 <div class="outline-text-3" id="text-working-with-dictionaries">
 <div class="org-src-container">
-<pre class="src src-language-bash">echo "${sounds[dog]}" # Dog's sound
+<pre class="src src-language-bash"><code>echo "${sounds[dog]}" # Dog's sound
 echo "${sounds[@]}"   # All values
 echo "${!sounds[@]}"  # All keys
 echo "${#sounds[@]}"  # Number of elements
 unset sounds[dog]     # Delete dog
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1253,10 +1254,10 @@ unset sounds[dog]     # Delete dog
 <h4 id="iterate-over-values">Iterate over values</h4>
 <div class="outline-text-4" id="text-iterate-over-values">
 <div class="org-src-container">
-<pre class="src src-language-bash">for val in "${sounds[@]}"; do
+<pre class="src src-language-bash"><code>for val in "${sounds[@]}"; do
   echo "$val"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1264,10 +1265,10 @@ done
 <h4 id="iterate-over-keys">Iterate over keys</h4>
 <div class="outline-text-4" id="text-iterate-over-keys">
 <div class="org-src-container">
-<pre class="src src-language-bash">for key in "${!sounds[@]}"; do
+<pre class="src src-language-bash"><code>for key in "${!sounds[@]}"; do
   echo "$key"
 done
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1281,11 +1282,11 @@ done
 <h3 id="options-1">Options</h3>
 <div class="outline-text-3" id="text-options-1">
 <div class="org-src-container">
-<pre class="src src-language-bash">set -o noclobber  # Avoid overlay files (echo "hi" &gt; foo)
+<pre class="src src-language-bash"><code>set -o noclobber  # Avoid overlay files (echo "hi" &gt; foo)
 set -o errexit    # Used to exit upon error, avoiding cascading errors
 set -o pipefail   # Unveils hidden failures
 set -o nounset    # Exposes unset variables
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1293,12 +1294,12 @@ set -o nounset    # Exposes unset variables
 <h3 id="glob-options">Glob options</h3>
 <div class="outline-text-3" id="text-glob-options">
 <div class="org-src-container">
-<pre class="src src-language-bash">shopt -s nullglob    # Non-matching globs are removed  ('*.foo' =&gt; '')
+<pre class="src src-language-bash"><code>shopt -s nullglob    # Non-matching globs are removed  ('*.foo' =&gt; '')
 shopt -s failglob    # Non-matching globs throw errors
 shopt -s nocaseglob  # Case insensitive globs
 shopt -s dotglob     # Wildcards match dotfiles ("*.sh" =&gt; ".foo.sh")
 shopt -s globstar    # Allow ** for recursive matches ('lib/**/*.rb' =&gt; 'lib/a/b/c.rb')
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -1499,19 +1500,19 @@ etc.
 <h3 id="numeric-calculations">Numeric calculations</h3>
 <div class="outline-text-3" id="text-numeric-calculations">
 <div class="org-src-container">
-<pre class="src src-language-bash">$((a + 200))      # Add 200 to $a
-</pre>
+<pre class="src src-language-bash"><code>$((a + 200))      # Add 200 to $a
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">$(($RANDOM%200))  # Random number 0..199
-</pre>
+<pre class="src src-language-bash"><code>$(($RANDOM%200))  # Random number 0..199
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">declare -i count  # Declare as type integer
+<pre class="src src-language-bash"><code>declare -i count  # Declare as type integer
 count+=1          # Increment
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1519,9 +1520,9 @@ count+=1          # Increment
 <h3 id="subshells">Subshells</h3>
 <div class="outline-text-3" id="text-subshells">
 <div class="org-src-container">
-<pre class="src src-language-bash">(cd somedir; echo "I'm now in $PWD")
+<pre class="src src-language-bash"><code>(cd somedir; echo "I'm now in $PWD")
 pwd # still in first directory
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1529,7 +1530,7 @@ pwd # still in first directory
 <h3 id="redirection">Redirection</h3>
 <div class="outline-text-3" id="text-redirection">
 <div class="org-src-container">
-<pre class="src src-language-bash">python hello.py &gt; output.txt            # stdout to (file)
+<pre class="src src-language-bash"><code>python hello.py &gt; output.txt            # stdout to (file)
 python hello.py &gt;&gt; output.txt           # stdout to (file), append
 python hello.py 2&gt; error.log            # stderr to (file)
 python hello.py 2&gt;&amp;1                    # stderr to stdout
@@ -1537,13 +1538,13 @@ python hello.py 2&gt;/dev/null             # stderr to (null)
 python hello.py &gt;output.txt 2&gt;&amp;1        # stdout and stderr to (file), equivalent to &amp;&gt;
 python hello.py &amp;&gt;/dev/null             # stdout and stderr to (null)
 echo "$0: warning: too many users" &gt;&amp;2  # print diagnostic message to stderr
-</pre>
+</code></pre>
 </div>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">python hello.py &lt; foo.txt      # feed foo.txt to stdin for python
+<pre class="src src-language-bash"><code>python hello.py &lt; foo.txt      # feed foo.txt to stdin for python
 diff &lt;(ls -r) &lt;(ls)            # Compare two stdout without files
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1551,9 +1552,9 @@ diff &lt;(ls -r) &lt;(ls)            # Compare two stdout without files
 <h3 id="inspecting-commands">Inspecting commands</h3>
 <div class="outline-text-3" id="text-inspecting-commands">
 <div class="org-src-container">
-<pre class="src src-language-bash">command -V cd
+<pre class="src src-language-bash"><code>command -V cd
 #=&gt; "cd is a function/alias/whatever"
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1561,8 +1562,8 @@ diff &lt;(ls -r) &lt;(ls)            # Compare two stdout without files
 <h3 id="trap-errors">Trap errors</h3>
 <div class="outline-text-3" id="text-trap-errors">
 <div class="org-src-container">
-<pre class="src src-language-bash">trap 'echo Error at about $LINENO' ERR
-</pre>
+<pre class="src src-language-bash"><code>trap 'echo Error at about $LINENO' ERR
+</code></pre>
 </div>
 
 <p>
@@ -1570,13 +1571,13 @@ or
 </p>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">traperr() {
+<pre class="src src-language-bash"><code>traperr() {
   echo "ERROR: ${BASH_SOURCE[1]} at about ${BASH_LINENO[0]}"
 }
 
 set -o errtrace
 trap traperr ERR
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1584,7 +1585,7 @@ trap traperr ERR
 <h3 id="caseswitch">Case/switch</h3>
 <div class="outline-text-3" id="text-caseswitch">
 <div class="org-src-container">
-<pre class="src src-language-bash">case "$1" in
+<pre class="src src-language-bash"><code>case "$1" in
   start | up)
     vagrant up
     ;;
@@ -1593,7 +1594,7 @@ trap traperr ERR
     echo "Usage: $0 {start|stop|ssh}"
     ;;
 esac
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1601,8 +1602,8 @@ esac
 <h3 id="source-relative">Source relative</h3>
 <div class="outline-text-3" id="text-source-relative">
 <div class="org-src-container">
-<pre class="src src-language-bash">source "${0%/*}/../share/foo.sh"
-</pre>
+<pre class="src src-language-bash"><code>source "${0%/*}/../share/foo.sh"
+</code></pre>
 </div>
 </div>
 </div>
@@ -1610,7 +1611,7 @@ esac
 <h3 id="printf">printf</h3>
 <div class="outline-text-3" id="text-printf">
 <div class="org-src-container">
-<pre class="src src-language-bash">printf "Hello %s, I'm %s" Sven Olga
+<pre class="src src-language-bash"><code>printf "Hello %s, I'm %s" Sven Olga
 #=&gt; "Hello Sven, I'm Olga
 
 printf "1 + 1 = %d" 2
@@ -1622,7 +1623,7 @@ printf "This is how you print a float: %f" 2
 printf '%s\n' '#!/bin/bash' 'echo hello' &gt;file
 # format string is applied to each group of arguments
 printf '%i+%i=%i\n' 1 2 3  4 5 9
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1700,9 +1701,9 @@ printf '%i+%i=%i\n' 1 2 3  4 5 9
 <h4 id="example-2">Example</h4>
 <div class="outline-text-4" id="text-example-2">
 <div class="org-src-container">
-<pre class="src src-language-bash">echo "Welcome To Devhints" | tr '[:lower:]' '[:upper:]'
+<pre class="src src-language-bash"><code>echo "Welcome To Devhints" | tr '[:lower:]' '[:upper:]'
 WELCOME TO DEVHINTS
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1711,8 +1712,8 @@ WELCOME TO DEVHINTS
 <h3 id="directory-of-script">Directory of script</h3>
 <div class="outline-text-3" id="text-directory-of-script">
 <div class="org-src-container">
-<pre class="src src-language-bash">dir=${0%/*}
-</pre>
+<pre class="src src-language-bash"><code>dir=${0%/*}
+</code></pre>
 </div>
 </div>
 </div>
@@ -1720,7 +1721,7 @@ WELCOME TO DEVHINTS
 <h3 id="getting-options">Getting options</h3>
 <div class="outline-text-3" id="text-getting-options">
 <div class="org-src-container">
-<pre class="src src-language-bash">while [[ "$1" =~ ^- &amp;&amp; ! "$1" == "--" ]]; do case $1 in
+<pre class="src src-language-bash"><code>while [[ "$1" =~ ^- &amp;&amp; ! "$1" == "--" ]]; do case $1 in
   -V | --version )
     echo "$version"
     exit
@@ -1733,7 +1734,7 @@ WELCOME TO DEVHINTS
     ;;
 esac; shift; done
 if [[ "$1" == '--' ]]; then shift; fi
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1741,10 +1742,10 @@ if [[ "$1" == '--' ]]; then shift; fi
 <h3 id="heredoc">Heredoc</h3>
 <div class="outline-text-3" id="text-heredoc">
 <div class="org-src-container">
-<pre class="src src-language-sh">cat &lt;&lt;END
+<pre class="src src-language-sh"><code>cat &lt;&lt;END
 hello world
 END
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -1758,8 +1759,8 @@ See
 <h3 id="herestring">Herestring</h3>
 <div class="outline-text-3" id="text-herestring">
 <div class="org-src-container">
-<pre class="src src-language-sh">tr '[:lower:]' '[:upper:]' &lt;&lt;&lt; "Will be uppercased, even $variable"
-</pre>
+<pre class="src src-language-sh"><code>tr '[:lower:]' '[:upper:]' &lt;&lt;&lt; "Will be uppercased, even $variable"
+</code></pre>
 </div>
 
 <p>
@@ -1773,14 +1774,14 @@ See
 <h3 id="process-substitution">Process substitution</h3>
 <div class="outline-text-3" id="text-process-substitution">
 <div class="org-src-container">
-<pre class="src src-language-sh"># loop on myfunc output lines
+<pre class="src src-language-sh"><code># loop on myfunc output lines
 while read -r line; do
   echo "$line"
 done &lt; &lt;(myfunc)
 
 # compare content of two folders
 diff &lt;(ls "$dir1") &lt;(ls "$dir2")
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -1794,10 +1795,10 @@ treated as a file. See
 <h3 id="reading-input">Reading input</h3>
 <div class="outline-text-3" id="text-reading-input">
 <div class="org-src-container">
-<pre class="src src-language-bash">echo -n "Proceed? [y/n]: "
+<pre class="src src-language-bash"><code>echo -n "Proceed? [y/n]: "
 read -r ans
 echo "$ans"
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -1805,8 +1806,8 @@ The <code>-r</code> option disables a peculiar legacy behavior with backslashes.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-language-bash">read -n 1 ans    # Just one character
-</pre>
+<pre class="src src-language-bash"><code>read -n 1 ans    # Just one character
+</code></pre>
 </div>
 </div>
 </div>
@@ -1870,12 +1871,12 @@ See
 <h3 id="go-to-previous-directory">Go to previous directory</h3>
 <div class="outline-text-3" id="text-go-to-previous-directory">
 <div class="org-src-container">
-<pre class="src src-language-bash">pwd # /home/user/foo
+<pre class="src src-language-bash"><code>pwd # /home/user/foo
 cd bar/
 pwd # /home/user/foo/bar
 cd -
 pwd # /home/user/foo
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1883,10 +1884,10 @@ pwd # /home/user/foo
 <h3 id="check-for-commands-result">Check for command's result</h3>
 <div class="outline-text-3" id="text-check-for-commands-result">
 <div class="org-src-container">
-<pre class="src src-language-bash">if ping -c 1 google.com; then
+<pre class="src src-language-bash"><code>if ping -c 1 google.com; then
   echo "It appears you have a working internet connection"
 fi
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1894,10 +1895,10 @@ fi
 <h3 id="grep-check">Grep check</h3>
 <div class="outline-text-3" id="text-grep-check">
 <div class="org-src-container">
-<pre class="src src-language-bash">if grep -q 'foo' ~/.bash_history; then
+<pre class="src src-language-bash"><code>if grep -q 'foo' ~/.bash_history; then
   echo "You appear to have typed 'foo' in the past"
 fi
-</pre>
+</code></pre>
 </div>
 </div>
 </div>
@@ -1921,7 +1922,7 @@ fi
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: <a href="https://devhints.io/bash">devhints.io</a></p>
-<p class="date">Created: 2026-03-06 Fri 17:05</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

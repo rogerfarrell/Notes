@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-01 Tue 00:34 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Taking notes in Vim</title>
@@ -208,13 +208,13 @@ necessary to maximize efficiency for real-time thought-capture.
 <b>This note is a work in progress. It may be out-of-date or have
 incomplete information.</b>
 </p>
-<div id="outline-container-org1fcebef" class="outline-2">
-<h2 id="org1fcebef">Current solution</h2>
-<div class="outline-text-2" id="text-org1fcebef">
+<div id="outline-container-org7e5b8b6" class="outline-2">
+<h2 id="org7e5b8b6">Current solution</h2>
+<div class="outline-text-2" id="text-org7e5b8b6">
 </div>
-<div id="outline-container-org766da6f" class="outline-3">
-<h3 id="org766da6f">Configure Vim's handling of markdown files</h3>
-<div class="outline-text-3" id="text-org766da6f">
+<div id="outline-container-org16c85c3" class="outline-3">
+<h3 id="org16c85c3">Configure Vim's handling of markdown files</h3>
+<div class="outline-text-3" id="text-org16c85c3">
 <p>
 I have a file type plugin at <code>~/.vim/ftplugin/markdown.vim</code>. There are
 several settings in that file that improve my workflow specifically for
@@ -222,9 +222,9 @@ taking markdown notes.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb0031f4" class="outline-3">
-<h3 id="orgb0031f4">Markdown syntax</h3>
-<div class="outline-text-3" id="text-orgb0031f4">
+<div id="outline-container-org21c3d7d" class="outline-3">
+<h3 id="org21c3d7d">Markdown syntax</h3>
+<div class="outline-text-3" id="text-org21c3d7d">
 <p>
 Markdown is the de facto standard for note-taking, it lacks a single
 definitive spec. Since Pandoc is the best tool for Markdown conversion,
@@ -235,9 +235,9 @@ spec</a>. If a fallback is required for further clarity, I will use
 </p>
 </div>
 </div>
-<div id="outline-container-org1654b60" class="outline-3">
-<h3 id="org1654b60">Representing keystrokes</h3>
-<div class="outline-text-3" id="text-org1654b60">
+<div id="outline-container-orga9dae74" class="outline-3">
+<h3 id="orga9dae74">Representing keystrokes</h3>
+<div class="outline-text-3" id="text-orga9dae74">
 <p>
 Since I spend a lot of time in the Vim help docs, I have decided to use
 Vim's notation for keystrokes and special characters. In practice, this
@@ -247,9 +247,9 @@ notation syntax, see <code>:help notation</code>.
 </p>
 </div>
 </div>
-<div id="outline-container-org72536fe" class="outline-3">
-<h3 id="org72536fe">Links instead of tags</h3>
-<div class="outline-text-3" id="text-org72536fe">
+<div id="outline-container-org5eda811" class="outline-3">
+<h3 id="org5eda811">Links instead of tags</h3>
+<div class="outline-text-3" id="text-org5eda811">
 <p>
 The zettelkasten method prefers curated entry points to notes over
 content searches. In the spirit of this convention, I have elected to
@@ -259,9 +259,9 @@ syntax.
 </p>
 </div>
 </div>
-<div id="outline-container-orgd56998e" class="outline-3">
-<h3 id="orgd56998e">Pandoc for online viewing</h3>
-<div class="outline-text-3" id="text-orgd56998e">
+<div id="outline-container-org5efe5dd" class="outline-3">
+<h3 id="org5efe5dd">Pandoc for online viewing</h3>
+<div class="outline-text-3" id="text-org5efe5dd">
 <p>
 I am building my notes using Pandoc via a makefile. Currently, I am only
 using one non-default Pandoc extension:
@@ -274,13 +274,13 @@ links, but they interrupted my flow-state.
 </div>
 </div>
 </div>
-<div id="outline-container-org5376993" class="outline-2">
-<h2 id="org5376993">Previous solutions</h2>
-<div class="outline-text-2" id="text-org5376993">
+<div id="outline-container-orga93b6a6" class="outline-2">
+<h2 id="orga93b6a6">Previous solutions</h2>
+<div class="outline-text-2" id="text-orga93b6a6">
 </div>
-<div id="outline-container-org86f17be" class="outline-3">
-<h3 id="org86f17be">Vim help docs</h3>
-<div class="outline-text-3" id="text-org86f17be">
+<div id="outline-container-org443422e" class="outline-3">
+<h3 id="org443422e">Vim help docs</h3>
+<div class="outline-text-3" id="text-org443422e">
 <p>
 Vim supports writing your own custom help docs in the VIMDOC format.
 With some simple configuration, these can be accessed in exactly the
@@ -302,9 +302,9 @@ line in the below format,<sup><a id="fnr.1" class="footref" href="#fn.1" role="d
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org242ff1b" class="outline-4">
-<h4 id="org242ff1b">Configuring Vim</h4>
-<div class="outline-text-4" id="text-org242ff1b">
+<div id="outline-container-org8c3247b" class="outline-4">
+<h4 id="org8c3247b">Configuring Vim</h4>
+<div class="outline-text-4" id="text-org8c3247b">
 <p>
 Some minimal configuration is required to enable custom VIMDOCS. The
 following should be added to your <i>.vimrc</i>.
@@ -323,9 +323,9 @@ autocmd BufWritePost ~/.vim/doc/* :helptags ~/.vim/doc
 </div>
 </div>
 </div>
-<div id="outline-container-org9c2b536" class="outline-4">
-<h4 id="org9c2b536">Making a template</h4>
-<div class="outline-text-4" id="text-org9c2b536">
+<div id="outline-container-org9824ce8" class="outline-4">
+<h4 id="org9824ce8">Making a template</h4>
+<div class="outline-text-4" id="text-org9824ce8">
 <p>
 To reduce overhead when creating new notes a template like the one below
 is advisable. Note that I have set 'modifiable' and 'noreadonly' to
@@ -344,9 +344,9 @@ your text here
 </div>
 </div>
 </div>
-<div id="outline-container-org7c6b050" class="outline-4">
-<h4 id="org7c6b050">Writing to dos</h4>
-<div class="outline-text-4" id="text-org7c6b050">
+<div id="outline-container-org87fbc3c" class="outline-4">
+<h4 id="org87fbc3c">Writing to dos</h4>
+<div class="outline-text-4" id="text-org87fbc3c">
 <p>
 VIMDOC has a native syntax for to dos (see below). Note that real tabs
 must be used for the syntax highlighting to work. If 'expandtabs' is
@@ -361,9 +361,9 @@ the to do title must begin with a lower case letter.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd74be17" class="outline-3">
-<h3 id="orgd74be17">Vimwiki plugin</h3>
-<div class="outline-text-3" id="text-orgd74be17">
+<div id="outline-container-org87898b9" class="outline-3">
+<h3 id="org87898b9">Vimwiki plugin</h3>
+<div class="outline-text-3" id="text-org87898b9">
 <p>
 I tested <a href="https://github.com/vimwiki">Vimwiki</a> for several months. It
 extends Vim's note taking capability in many significant ways. Most
@@ -383,9 +383,9 @@ efficiency gains were marginal.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb25e97a" class="outline-3">
-<h3 id="orgb25e97a">Publishing notes with MDwiki</h3>
-<div class="outline-text-3" id="text-orgb25e97a">
+<div id="outline-container-org2c6a10f" class="outline-3">
+<h3 id="org2c6a10f">Publishing notes with MDwiki</h3>
+<div class="outline-text-3" id="text-org2c6a10f">
 <p>
 While using Vimwiki, I published my notes with
 <a href="https://dynalon.github.io/mdwiki/">MDwiki</a>.
@@ -410,7 +410,7 @@ While using Vimwiki, I published my notes with
 </div></div>
 <div id="postamble" class="status">
 <p class="author">Author: Roger Farrell</p>
-<p class="date">Created: 2026-12-01 Tue 00:34</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

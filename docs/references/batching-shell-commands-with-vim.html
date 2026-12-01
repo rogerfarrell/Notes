@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-09-18 Thu 14:13 -->
+<!-- 2026-12-01 Tue 11:17 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Batching shell commands with Vim</title>
@@ -57,6 +57,7 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -71,7 +72,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
+  pre.src-js:before { content: 'JavaScript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -211,12 +212,12 @@ This workflow does enable some interesting manipulations via Vim.
 <div class="outline-text-2" id="text-example-renaming-files">
 <p>
 Suppose you have a group of markdown files in a directory with spaces in
-the filenames&#x2026;.
+the filenames&hellip;.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh">\ls *.md | vim -
-</pre>
+<pre class="src src-sh"><code>\ls *.md | vim -
+</code></pre>
 </div>
 
 <p>
@@ -226,10 +227,10 @@ result will be a new vim buffer with a list of filenames as plain text:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh">a file with spaces in the name.md
+<pre class="src src-sh"><code>a file with spaces in the name.md
 another file.md
 why would anyone use spaces in filenames.md
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -239,10 +240,10 @@ following.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh">mv a\ file\ with\ spaces\ in\ the\ name.md              a-file-with-spaces-in-the-name.md
+<pre class="src src-sh"><code>mv a\ file\ with\ spaces\ in\ the\ name.md              a-file-with-spaces-in-the-name.md
 mv another\ file.md                                     another-file.md
 mv why\ would\ anyone\ use\ spaces\ in\ filenames.md    why-would-anyone-use-spaces-in-filenames.md
-</pre>
+</code></pre>
 </div>
 
 <p>
@@ -251,15 +252,15 @@ command.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-vim">:w !sh
-</pre>
+<pre class="src src-vim"><code>:w !sh
+</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Vim Tips Wiki,</p>
-<p class="date">Created: 2025-09-18 Thu 14:13</p>
+<p class="date">Created: 2026-12-01 Tue 11:17</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
