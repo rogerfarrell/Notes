@@ -1,0 +1,16 @@
+:PROPERTIES:
+:ID:       B88FCD18-D219-4AB9-A803-3DBBEC0325DB
+:END:
+#+TITLE: Zettels must be immutable
+
+The zettelkasten method owes much of its efficaciousness to the
+immutability of prior notes. As the number of notes increase, it
+becomes impractical to make sweeping structural changes. Furthermore,
+great care must be taken even when tweaking individual notes. The
+solution is simple, write with pen instead of pencil. Depending on the
+linking method, links may be appended to prior notes. However, this
+should be avoided when possible. When using the folgezettel
+schema[fn:1], the inherent structural relationships between IDs
+provide asynchronous relationships between current and future notes.
+
+[fn:1] This is a definite advantage of the [[id:B6A50340-369E-45E6-BFBB-F8179FFE9AAF][folgezettel schema]].

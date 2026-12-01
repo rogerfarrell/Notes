@@ -5,7 +5,11 @@
 #+STARTUP: overview
 #+OPTIONS: toc:nil num:nil prop:Cite
 #+COLUMNS: %TIMESTAMP_IA(time) %125ITEM(entry) %75Cite(citation)
-
+* ID-based zettelkasten via a minimal vanilla org-mode config
+:PROPERTIES:
+:Cite: [[https://github.com/egh/org-mode-zettelkasten]]
+:END:
+[2026-12-01]
 * Monads explained in the context of Guix
 :PROPERTIES:
 :Cite: [[https://guix.gnu.org/blog/2023/dissecting-guix-part-2-the-store-monad/]]
