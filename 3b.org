@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       E48231FB-10A0-4C59-B741-10503BF00BA6
+:END:
+#+title: 3b Functional Programming
+
+- [[file:deriving-recursive-expressions.org]]
+- [[file:how-data-mutates-in-a-functional-paradigm.org]]
+- [[file:description-of-monads-in-functional-programming.org]]

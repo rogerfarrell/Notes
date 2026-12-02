@@ -1,6 +1,0 @@
-:PROPERTIES:
-:ID:       86A8390A-92C5-4C0C-83E6-50857635BF8A
-:END:
-#+title: Mythology
-
-- [[id:6B3B2A8B-1C3D-4193-852A-463C4C29E831][Myths do not have authors]]

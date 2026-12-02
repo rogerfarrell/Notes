@@ -1,7 +1,0 @@
-:PROPERTIES:
-:ID:       D872DBB6-D439-446A-A453-9EBE6D8D7AA3
-:END:
-#+title: Guix
-
-- [[file:reproducible-channels-with-guix.org]]
-- [[file:guix-todo.org]]

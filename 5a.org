@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       D872DBB6-D439-446A-A453-9EBE6D8D7AA3
+:END:
+#+title: 5a Guix
+
+- [[file:5a1.org][5a1 Reproducible channels with Guix]]
+- [[file:5a2.org][5a2 Guix TODO]]

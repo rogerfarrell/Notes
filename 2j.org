@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       F4E697BB-38AD-44A0-A21E-0178CAFBC30B
+:END:
+#+title: 2j Veils
+
+- [[file:2e.org][2e Nakedness is the body unveiled]]
+- [[file:2j1.org][2j1 Veils reveal through concealment]]
+- [[file:2j2.org][2j2 How to go beyond the veil]]
+- [[file:2j3.org][2j3 Riddles are a type of veil]]
+- [[file:2j4.org][2j4 Virtue is a covering]]

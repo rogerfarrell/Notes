@@ -1,0 +1,16 @@
+:PROPERTIES:
+:ID:       BAD63CC8-B363-4A0C-9DB9-FB312685B49A
+:END:
+#+title: 9 Religion
+
+- [[id:64507A5D-E2D4-4D98-B62C-7108D577A615][Bible]]
+- [[id:9FAF9643-8491-4477-815F-23479D9A6CCC][Defining the Christmas Spirit]]
+- [[id:E0C0D82D-1235-40D0-8664-08C9B89D80D3][Cultural Christianity is a good thing]]
+- [[id:3245A94F-5DB2-486D-BA61-F615FD3FF2C3][Piety strives not for perfection]]
+- [[id:90F6EC14-1D84-402F-BAA4-3230EA3CB14D][Separation of Church and state is incompatible with state]]
+- [[id:2102CB74-F188-442A-95E7-0CE5B0B9874B][Theology]]
+
+--------------
+
+- [[id:3D2CBC21-23DE-422A-9C99-158555912C25][Paschal greeting in Greek]]
+- [[id:79B7B4B3-3C75-419D-8428-BC435144E646][The Lord's Prayer in Greek]]

@@ -1,9 +1,0 @@
-:PROPERTIES:
-:ID:       FF00A210-D3AC-4FC0-8919-A7AB331394B9
-:END:
-#+title: Veils as tools for deception
-
-When used constructively, [[id:F7A342DD-FF0D-4AE6-B5CF-286A2B82F579][veils reveal through concealment]]. However,
-they can also be used destructively to conjure false revelations. In
-these cases, the veiled impressions suggest concealed natures that are
-other than the true natures of the veiled things.

@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       D87B09C3-1D85-468F-BDED-7E7DC379F441
+:END:
+#+title: 5b macOS
+
+- [[file:5b1.org][5b1 Config for macOS]]
+- [[file:5b2.org][5b2 General naming conventions]]

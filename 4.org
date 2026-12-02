@@ -1,0 +1,11 @@
+:PROPERTIES:
+:ID:       6181807D-D625-44BE-A3DD-DE79420B115E
+:END:
+#+TITLE: 4 Emacs
+
+Emacs has a superb, nearly exhaustive help system. My goal in these
+notes is to map my own exploration of Emacs, citing the help system as
+I go.
+
+- [[file:4a.org][4a Emacs native backups]]
+- [[file:4b.org][4b Quick notes with org capture]]

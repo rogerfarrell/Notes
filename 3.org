@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID:       0964BB1B-00F1-49FB-B441-6F7A4F82FB89
+:END:
+#+title: 3 Development
+
+- [[file:3a.org][3a Flag external links with css]]
+- [[file:3b.org][3b Functional Programming]]
+- [[file:3c.org][3c Simplest possible CSS dark mode]]
+- [[file:3d.org][3d Vim]]

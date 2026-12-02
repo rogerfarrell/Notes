@@ -1,7 +1,0 @@
-:PROPERTIES:
-:ID:       77F70D8F-B463-4777-B437-1ABEB499C8DB
-:END:
-#+title: Negative relationships
-
-- active externalism
-  - depth of understanding

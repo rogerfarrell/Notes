@@ -1,0 +1,14 @@
+:PROPERTIES:
+:ID:       73C223DC-7B8D-4CE6-B8BA-F2CA04358627
+:END:
+#+title: 5 Computer
+
+- [[file:5a.org][5a Guix]]
+- [[file:5b.org][5b macOS]]
+- [[file:5c.org][5c Software]]
+- [[file:5d.org][5d Typing]]
+- [[file:5e.org][5e Shells]]
+
+-----
+
+- [[id:EFDE0B0A-2E39-48BB-8242-8C4DC500393A][Structure and Interpretation of Computer Programs]] 

@@ -20,14 +20,17 @@ To see a frequently-updated history of stuff I am currently learning
 about, check out my learning log: [[id:D67C462D-80C3-474E-A79B-075762F2403E][Learning log]].
 
 * The registry
-- [[id:3A529FE4-F8D2-4824-8E06-B4E99CBDB6E4][Art]]
-- [[id:73C223DC-7B8D-4CE6-B8BA-F2CA04358627][Computer]]
-- [[id:0964BB1B-00F1-49FB-B441-6F7A4F82FB89][Development]]
-- [[id:73D546B8-EECF-4F77-BDB0-E33DBF8FB222][DIY]] 
-- [[id:BA37FB70-DCF5-40FA-8690-600D61615F54][Education]]
-- [[id:6181807D-D625-44BE-A3DD-DE79420B115E][Emacs]]
-- [[id:28AAB5FF-48AE-4C2F-BDF3-9B77264E71AF][History]]
-- [[id:86A8390A-92C5-4C0C-83E6-50857635BF8A][Mythology]]
-- [[id:BAD63CC8-B363-4A0C-9DB9-FB312685B49A][Religion]]
-- [[id:32DEDD4B-E764-4AEE-BB12-7E773DCFED53][Symbolism]]
-- [[id:36CA2FD0-03C5-460E-BE98-8E526C057A84][Zettelkasten]]
+:PROPERTIES:
+:ID:       053C25AD-EBAD-4A5F-9FBB-31F68D74DCB5
+:END:
+- [[file:1.org][1 Zettelkasten]]
+- [[file:2.org][2 Symbolism]]
+- [[file:3.org][3 Development]]
+- [[file:4.org][4 Emacs]]
+- [[file:5.org][5 Computer]]
+- [[file:6.org][6 Art]]
+- [[file:7.org][7 DIY]]
+- [[file:8.org][8 Mythology]]
+- [[file:9.org][9 Religion]]
+- [[file:10.org][10 Education]]
+- [[file:11.org][11 History]]

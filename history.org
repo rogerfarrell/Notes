@@ -1,6 +1,0 @@
-:PROPERTIES:
-:ID:       28AAB5FF-48AE-4C2F-BDF3-9B77264E71AF
-:END:
-#+title: History
-
-- [[id:1BF535DA-B268-4535-94A2-30B9DA9937D2][The purpose of history]]

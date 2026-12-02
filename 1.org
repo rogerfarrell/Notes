@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       36CA2FD0-03C5-460E-BE98-8E526C057A84
+:END:
+#+title: 1 Zettelkasten
+
+- [[file:1a.org][1a Learning begins with exposure]]
+- [[file:1b.org][1b My personal zettelkasten workflow]]
+- [[file:1c.org][1c Reference notes are important for Vim help docs]]
+- [[file:1d.org][1d Zettelkasten as a separate consciousness]]
+- [[file:1e.org][1e Zettelkasten rules]]
