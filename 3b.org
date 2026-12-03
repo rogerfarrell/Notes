@@ -3,6 +3,6 @@
 :END:
 #+title: 3b Functional Programming
 
-- [[file:deriving-recursive-expressions.org]]
-- [[file:how-data-mutates-in-a-functional-paradigm.org]]
-- [[file:description-of-monads-in-functional-programming.org]]
+- [[file:3b1.org][3b1 Deriving recursive expressions]]
+- [[file:3b2.org][3b2 How data mutates in a functional paradigm]]
+- [[file:3b3.org][3b3 Description of monads in functional programming]]

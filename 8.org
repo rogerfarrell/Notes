@@ -3,4 +3,4 @@
 :END:
 #+title: 8 Mythology
 
-- [[id:6B3B2A8B-1C3D-4193-852A-463C4C29E831][Myths do not have authors]]
+- [[file:8a.org][8a Myths do not have authors]]

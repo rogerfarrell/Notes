@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       AE6B6B75-4700-475C-B7EC-B7284338D0D2
+:END:
 #+title: Guide: Markdown-to-InDesign workflow
 
 #+author: Roger Farrell

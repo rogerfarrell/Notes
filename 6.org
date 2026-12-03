@@ -3,7 +3,7 @@
 :END:
 #+title: 6 Art
 
-- [[id:8621AB16-D8F0-4474-BAA9-48CD8837C372][Comparison of public key encryption and narrative unfolding]]
+- [[file:6a.org][6a Comparison of public key encryption and narrative unfolding]]
 
 --------------
 

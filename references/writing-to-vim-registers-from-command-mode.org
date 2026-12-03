@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       D7982A18-16B7-4183-B657-A0160C9E4E7B
+:END:
 #+title: Writing to vim registers from command mode
 
 #+author: Roger Farrell

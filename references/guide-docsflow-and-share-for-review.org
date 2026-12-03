@@ -1,21 +1,19 @@
+:PROPERTIES:
+:ID:       FAF54D94-4346-42BD-816B-0C6AC83E12A1
+:END:
 #+title: Guide: Docsflow and Share for Review
-
 #+author: Roger Farrell
-Manuscripts are frequently written in Google Docs.
-[[https://emsoftware.com/products/docsflow/][DocsFlow]] is a plugin for
-InDesign which dramatically improves the interoperability of the GDOC
-and INDD formats.[fn:1] In particular, it adds dynamic linking of
-content from GDOCs in a way that closely resembles Adobe's own ICML
-format. The following is my current workflow for laying out manuscripts
-from Google Docs via DocsFlow. It draws heavily from the
-[[https://emsoftware.com/products/docsflow/user-guide/][official
-DocsFlow user guide]]. Be sure to check it out for more exhaustive
-step-by-step walk-throughs.
+
+Manuscripts are frequently written in Google Docs. [[https://emsoftware.com/products/docsflow/][DocsFlow]] is a
+plugin for InDesign which dramatically improves the interoperability
+of the GDOC and INDD formats.[fn:1] In particular, it adds dynamic
+linking of content from GDOCs in a way that closely resembles Adobe's
+own ICML format. The following is my current workflow for laying out
+manuscripts from Google Docs via DocsFlow. It draws heavily from the
+[[https://emsoftware.com/products/docsflow/user-guide/][official DocsFlow user guide]]. Be sure to check it out for more
+exhaustive step-by-step walk-throughs.
 
 * Note: Text and formatting are different kinds of data
-:PROPERTIES:
-:CUSTOM_ID: note-text-and-formatting-are-different-kinds-of-data
-:END:
 Most typsetting consists of adding graphical formatting to a (mostly)
 unformatted text manuscript. It is important to understand that these
 are two different kinds of information. The manuscript is (basically)
@@ -31,17 +29,11 @@ without its drawbacks. To avoid lots of weird unexpected behavior, it is
 best to make content (text) changes in the GDOC whenever possible.
 
 * Step 1: Set up the INDD
-:PROPERTIES:
-:CUSTOM_ID: step-1-set-up-the-indd
-:END:
 DocsFlow supports one InDesign story per GDOC. You may need to thread
 text frames around content not managed by DocsFlow. Cover, title, table
 of contents, and other pages will need to be added separately.
 
 * Step 1: Import the manuscript
-:PROPERTIES:
-:CUSTOM_ID: step-1-import-the-manuscript
-:END:
 In the DocsFlow place menu, be sure =Show import options= and
 =Link to document= are selected. Then add mappings for italic, semibold,
 and semibold-italic character styles in the subsequent import options.
@@ -50,20 +42,13 @@ want to add paragraph style mappings for headings depending on your
 InDesign stylesheet.
 
 * Step 2: Typset in InDesign
-:PROPERTIES:
-:CUSTOM_ID: step-2-typset-in-indesign
-:END:
 As we established prior, content should be edited in Google Docs
 whenever possible. Other than that, the typsetting workflow is
 essentially unchanged.
 
 * Step 3: Handle corrections
-:PROPERTIES:
-:CUSTOM_ID: step-3-handle-corrections
-:END:
 Once the INDD is ready for proofing, a preview link should be sent via
-[[https://helpx.adobe.com/indesign/using/share-for-review.html][Share
-for Review]]. The corrections workflow is simple:
+[[https://helpx.adobe.com/indesign/using/share-for-review.html][Share for Review]]. The corrections workflow is simple:
 
 1. Share the preview URL
 2. View comments directly in InDesign
@@ -73,15 +58,10 @@ for Review]]. The corrections workflow is simple:
 --------------
 
 * References
-:PROPERTIES:
-:CUSTOM_ID: references
-:END:
-- DocsFlow user guide:
+- DocsFlow user guide ::
   [[https://emsoftware.com/products/docsflow/user-guide/]]
-- InDesign User Guide, Share for Review:
+- InDesign User Guide, Share for Review ::
   [[https://helpx.adobe.com/indesign/using/share-for-review.html]]
 
-[fn:1] The creators of DocsFlow, [[https://emsoftware.com][Em
-       Software]], have also created an equivalent plugin for Microsoft
-       Word called
-       [[https://emsoftware.com/products/wordsflow/][WordsFlow]].
+[fn:1] The creators of DocsFlow, [[https://emsoftware.com][Em Software]], have also created an
+       equivalent plugin for Microsoft Word called [[https://emsoftware.com/products/wordsflow/][WordsFlow]].

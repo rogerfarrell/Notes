@@ -1,0 +1,21 @@
+#+title: 5c5 Why CLIs are better for humans
+
+It seems natural to perceive command line interfaces as primitive,
+old-fashioned, and more computer-friendly than human-friendly. Yet, it
+is also not uncommon to develop a preference for CLIs after sufficient
+exposure. I think the reason for this is simple.
+
+CLIs are actually very human friendly, they simply presume a higher
+degree of contextual awareness. In other words, CLIs abstract away fewer
+details than graphical interfaces. While this makes the initial learning
+curve steeper, the payoff is very significant. Because CLIs force you to
+interact with the underlying concepts behind a tool, they are great
+learning environments. This learning organically develops into the
+perfect foundation for automated workflows via shell scripts, etc..
+
+By way of example, one could use Vim and sips to quickly convert the
+color profile for a batch of images.[fn:1] This is one step away from
+writing a shell script.
+
+[fn:1] See [[id:1D9C6CA9-7017-4CC4-9D72-F24A16A2FA4A][Batching shell commands with Vim]] and [[id:1B816E40-295D-44DA-90C2-2A0EBE3BD316][Change image color
+       profile with sips]].

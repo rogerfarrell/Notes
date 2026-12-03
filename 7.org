@@ -3,15 +3,8 @@
 :END:
 #+title: 7 DIY
 
-* Cars
-:PROPERTIES:
-:ID:       8401FC56-1111-4E93-B98D-98A1B8CF8C27
-:END:
+-----
+
 - [[id:A4183073-C222-468B-B984-02AD70CA9997][Guide: replace spark plugs on a Toyota 2GR-FE]]
 - [[id:D5715087-10C9-40F3-9E36-B932E41C5519][Guide: troubleshooting OBD code P0352]] 
-
-* Home appliances
-:PROPERTIES:
-:ID:       A40CD56B-DC4C-43FB-B019-7B4946FA25C6
-:END:
 - [[id:89265E94-0EB8-47B9-ADB1-11F2E858F752][Guide: replace AC condenser capacitor]]

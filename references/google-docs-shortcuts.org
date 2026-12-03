@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       D4B10F1C-D6AC-47A9-9C04-567B38706F19
+:END:
 #+title: Google Docs shortcuts
 
 #+author: Roger Farrell

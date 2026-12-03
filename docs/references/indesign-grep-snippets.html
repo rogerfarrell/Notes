@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-01 Tue 13:44 -->
+<!-- 2026-12-03 Thu 01:31 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>InDesign GREP snippets</title>
@@ -203,17 +203,17 @@
 InDesign uses a Perl flavor of regex.<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup> The following are some
 useful expressions I have accumulated over the years.
 </p>
-<div id="outline-container-find-page-references" class="outline-2">
-<h2 id="find-page-references">Find page references</h2>
-<div class="outline-text-2" id="text-find-page-references">
-<pre class="example" id="org2d8d1cf">
+<div id="outline-container-org6f205c8" class="outline-2">
+<h2 id="org6f205c8">Find page references</h2>
+<div class="outline-text-2" id="text-org6f205c8">
+<pre class="example" id="orgc9fedf2">
 \b(([Pp]age)|(p+\.))\s\d+
 </pre>
 </div>
 </div>
-<div id="outline-container-remove-extra-white-space" class="outline-2">
-<h2 id="remove-extra-white-space">Remove extra white space</h2>
-<div class="outline-text-2" id="text-remove-extra-white-space">
+<div id="outline-container-orgdbcc001" class="outline-2">
+<h2 id="orgdbcc001">Remove extra white space</h2>
+<div class="outline-text-2" id="text-orgdbcc001">
 <p>
 This looks for contiguous white space characters and removes all but the
 last instance.
@@ -223,7 +223,7 @@ last instance.
 Find:
 </p>
 
-<pre class="example" id="org82feb6a">
+<pre class="example" id="org7d99c0c">
 (\s+)(\s)
 </pre>
 
@@ -231,7 +231,7 @@ Find:
 Replace:
 </p>
 
-<pre class="example" id="org9076ea7">
+<pre class="example" id="org58578ab">
 $2
 </pre>
 </div>
@@ -242,8 +242,7 @@ $2
 
 <div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
 As far as I know this is not documented by Adobe directly. See
-<a href="https://graphicdesign.stackexchange.com/q/120440/211504">this
-question</a> on the graphic design Stack Exchange.
+<a href="https://graphicdesign.stackexchange.com/q/120440/211504">this question</a> on the graphic design Stack Exchange.
 </p></div></div>
 
 
@@ -251,7 +250,7 @@ question</a> on the graphic design Stack Exchange.
 </div></div>
 <div id="postamble" class="status">
 <p class="author">Author: Roger Farrell</p>
-<p class="date">Created: 2026-12-01 Tue 13:44</p>
+<p class="date">Created: 2026-12-03 Thu 01:31</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

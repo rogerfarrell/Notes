@@ -1,8 +1,7 @@
 :PROPERTIES:
 :ID:       45B7DF50-50FD-46DF-A145-99A5DC99E8AF
 :END:
-#+title: Ecclesiastical History, A History of the Church in 5 Books from
-A.D.322 to the Death of Theodore of Mopsuestia, A.D.427
+#+title: Ecclesiastical History, A History of the Church in 5 Books from A.D.322 to the Death of Theodore of Mopsuestia, A.D.427
 
 By Theodoretus (Bishop of Cyrus)
 

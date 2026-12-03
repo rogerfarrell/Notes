@@ -1,7 +1,0 @@
-:PROPERTIES:
-:ID:       2102CB74-F188-442A-95E7-0CE5B0B9874B
-:END:
-#+title: Theology
-
-- [[id:27AD237D-0DA1-4143-BAFD-B9F6954512BA][Christ's incarnation restores cosmic communion]]
-- [[id:13B1D371-C8DA-44A0-BDFC-72C26B3461B8][How Christians die for the sin of the world]]

@@ -1,16 +1,12 @@
+:PROPERTIES:
+:ID:       CC24313B-9F49-4914-97DC-85631E614E7F
+:END:
 #+TITLE: Bash scripting cheatsheet
 #+AUTHOR: [[https://devhints.io/bash][devhints.io]]
 
-
 * Getting started
-:PROPERTIES:
-:CUSTOM_ID: getting-started
-:END:
 
 ** Introduction
-:PROPERTIES:
-:CUSTOM_ID: introduction
-:END:
 
 This is a quick reference to getting started with Bash scripting.
 
@@ -22,9 +18,6 @@ This is a quick reference to getting started with Bash scripting.
   /(wiki.bash-hackers.org)/
 
 ** Example
-:PROPERTIES:
-:CUSTOM_ID: example
-:END:
 
 #+begin_src language-bash
 #!/usr/bin/env bash
@@ -34,9 +27,6 @@ echo "Hello $name!"
 #+end_src
 
 ** Variables
-:PROPERTIES:
-:CUSTOM_ID: variables
-:END:
 
 #+begin_src language-bash
 name="John"
@@ -55,9 +45,6 @@ cp -$options $wildcard /tmp
 #+end_src
 
 ** String quotes
-:PROPERTIES:
-:CUSTOM_ID: string-quotes
-:END:
 
 #+begin_src language-bash
 name="John"
@@ -66,9 +53,6 @@ echo 'Hi $name'  #=> Hi $name
 #+end_src
 
 ** Shell execution
-:PROPERTIES:
-:CUSTOM_ID: shell-execution
-:END:
 
 #+begin_src language-bash
 echo "I'm in $(pwd)"
@@ -80,9 +64,6 @@ See
 [[https://web.archive.org/web/20230326081741/https://wiki.bash-hackers.org/syntax/expansion/cmdsubst][Command substitution]]
 
 ** Conditional execution
-:PROPERTIES:
-:CUSTOM_ID: conditional-execution
-:END:
 
 #+begin_src language-bash
 git commit && git push
@@ -90,9 +71,6 @@ git commit || echo "Commit failed"
 #+end_src
 
 ** Functions
-:PROPERTIES:
-:CUSTOM_ID: functions-example
-:END:
 
 #+begin_src language-bash
 get_name() {
@@ -105,9 +83,6 @@ echo "You are $(get_name)"
 See: [[#functions][Functions]]
 
 ** Conditionals
-:PROPERTIES:
-:CUSTOM_ID: conditionals-example
-:END:
 
 #+begin_src language-bash
 if [[ -z "$string" ]]; then
@@ -120,9 +95,6 @@ fi
 See: [[#conditionals][Conditionals]]
 
 ** Strict mode
-:PROPERTIES:
-:CUSTOM_ID: strict-mode
-:END:
 
 #+begin_src language-bash
 set -euo pipefail
@@ -133,9 +105,6 @@ See:
 [[http://redsymbol.net/articles/unofficial-bash-strict-mode/][Unofficial bash strict mode]]
 
 ** Brace expansion
-:PROPERTIES:
-:CUSTOM_ID: brace-expansion
-:END:
 
 #+begin_src language-bash
 echo {A,B}.js
@@ -152,14 +121,8 @@ See:
 [[https://web.archive.org/web/20230207192110/https://wiki.bash-hackers.org/syntax/expansion/brace][Brace expansion]]
 
 * Parameter expansions
-:PROPERTIES:
-:CUSTOM_ID: parameter-expansions
-:END:
 
 ** Basics
-:PROPERTIES:
-:CUSTOM_ID: basics
-:END:
 
 #+begin_src language-bash
 name="John"
@@ -210,9 +173,6 @@ dir=${src%/*}     #=> "/path/to" (dirpath)
 #+end_src
 
 ** Prefix name expansion
-:PROPERTIES:
-:CUSTOM_ID: prefix-name-expansion
-:END:
 
 #+begin_src language-bash
 prefix_a=one
@@ -222,9 +182,6 @@ prefix_a prefix_b
 #+end_src
 
 ** Indirection
-:PROPERTIES:
-:CUSTOM_ID: indirection
-:END:
 
 #+begin_src language-bash
 name=joe
@@ -234,9 +191,6 @@ joe
 #+end_src
 
 ** Substitution
-:PROPERTIES:
-:CUSTOM_ID: substitution
-:END:
 
 | Code              | Description         |
 |-------------------+---------------------|
@@ -252,9 +206,6 @@ joe
 | =${foo/#from/to}= | Replace prefix      |
 
 ** Comments
-:PROPERTIES:
-:CUSTOM_ID: comments
-:END:
 
 #+begin_src language-bash
 # Single line comment
@@ -269,9 +220,6 @@ comment
 #+end_src
 
 ** Substrings
-:PROPERTIES:
-:CUSTOM_ID: substrings
-:END:
 
 | Expression      | Description                    |
 |-----------------+--------------------------------|
@@ -279,18 +227,12 @@ comment
 | =${foo:(-3):3}= | Substring from the right       |
 
 ** Length
-:PROPERTIES:
-:CUSTOM_ID: length
-:END:
 
 | Expression | Description      |
 |------------+------------------|
 | =${#foo}=  | Length of =$foo= |
 
 ** Manipulation
-:PROPERTIES:
-:CUSTOM_ID: manipulation
-:END:
 
 #+begin_src language-bash
 str="HELLO WORLD!"
@@ -303,9 +245,6 @@ echo "${str^^}"  #=> "HELLO WORLD!" (all uppercase)
 #+end_src
 
 ** Default values
-:PROPERTIES:
-:CUSTOM_ID: default-values
-:END:
 
 | Expression        | Description                                              |
 |-------------------+----------------------------------------------------------|
@@ -318,14 +257,8 @@ Omitting the =:= removes the (non)nullity checks, e.g. =${foo-val}=
 expands to =val= if unset otherwise =$foo=.
 
 * Loops
-:PROPERTIES:
-:CUSTOM_ID: loops
-:END:
 
 ** Basic for loop
-:PROPERTIES:
-:CUSTOM_ID: basic-for-loop
-:END:
 
 #+begin_src language-bash
 for i in /etc/rc.*; do
@@ -334,9 +267,6 @@ done
 #+end_src
 
 ** C-like for loop
-:PROPERTIES:
-:CUSTOM_ID: c-like-for-loop
-:END:
 
 #+begin_src language-bash
 for ((i = 0 ; i < 100 ; i++)); do
@@ -345,9 +275,6 @@ done
 #+end_src
 
 ** Ranges
-:PROPERTIES:
-:CUSTOM_ID: ranges
-:END:
 
 #+begin_src language-bash
 for i in {1..5}; do
@@ -356,9 +283,6 @@ done
 #+end_src
 
 *** With step size
-:PROPERTIES:
-:CUSTOM_ID: with-step-size
-:END:
 #+begin_src language-bash
 for i in {5..50..5}; do
     echo "Welcome $i"
@@ -366,9 +290,6 @@ done
 #+end_src
 
 ** Reading lines
-:PROPERTIES:
-:CUSTOM_ID: reading-lines
-:END:
 
 #+begin_src language-bash
 while read -r line; do
@@ -377,9 +298,6 @@ done <file.txt
 #+end_src
 
 ** Forever
-:PROPERTIES:
-:CUSTOM_ID: forever
-:END:
 
 #+begin_src language-bash
 while true; do
@@ -388,14 +306,8 @@ done
 #+end_src
 
 * Functions
-:PROPERTIES:
-:CUSTOM_ID: functions
-:END:
 
 ** Defining functions
-:PROPERTIES:
-:CUSTOM_ID: defining-functions
-:END:
 
 #+begin_src language-bash
 myfunc() {
@@ -415,9 +327,6 @@ myfunc "John"
 #+end_src
 
 ** Returning values
-:PROPERTIES:
-:CUSTOM_ID: returning-values
-:END:
 
 #+begin_src language-bash
 myfunc() {
@@ -431,9 +340,6 @@ result=$(myfunc)
 #+end_src
 
 ** Raising errors
-:PROPERTIES:
-:CUSTOM_ID: raising-errors
-:END:
 
 #+begin_src language-bash
 myfunc() {
@@ -450,9 +356,6 @@ fi
 #+end_src
 
 ** Arguments
-:PROPERTIES:
-:CUSTOM_ID: arguments
-:END:
 
 | Expression | Description                                    |
 |------------+------------------------------------------------|
@@ -470,14 +373,8 @@ See
 [[https://web.archive.org/web/20230318164746/https://wiki.bash-hackers.org/syntax/shellvars#special_parameters_and_shell_variables][Special parameters]].
 
 * Conditionals
-:PROPERTIES:
-:CUSTOM_ID: conditionals
-:END:
 
 ** Conditions
-:PROPERTIES:
-:CUSTOM_ID: conditions
-:END:
 
 Note that =[[= is actually a command/program that returns either =0=
 (true) or =1= (false). Any program that obeys the same logic (like all
@@ -500,9 +397,6 @@ see examples.
 | =(( NUM < NUM ))=        | Numeric conditions    |
 
 *** More conditions
-:PROPERTIES:
-:CUSTOM_ID: more-conditions
-:END:
 | Condition            | Description              |
 |----------------------+--------------------------|
 | =[[ -o noclobber ]]= | If OPTIONNAME is enabled |
@@ -511,9 +405,6 @@ see examples.
 | =[[ X || Y ]]=       | Or                       |
 
 ** File conditions
-:PROPERTIES:
-:CUSTOM_ID: file-conditions
-:END:
 
 | Condition               | Description             |
 |-------------------------+-------------------------|
@@ -530,9 +421,6 @@ see examples.
 | =[[ FILE1 -ef FILE2 ]]= | Same files              |
 
 ** Example
-:PROPERTIES:
-:CUSTOM_ID: example-1
-:END:
 
 #+begin_src language-bash
 # String
@@ -575,14 +463,8 @@ fi
 #+end_src
 
 * Arrays
-:PROPERTIES:
-:CUSTOM_ID: arrays
-:END:
 
 ** Defining arrays
-:PROPERTIES:
-:CUSTOM_ID: defining-arrays
-:END:
 
 #+begin_src language-bash
 Fruits=('Apple' 'Banana' 'Orange')
@@ -595,9 +477,6 @@ Fruits[2]="Orange"
 #+end_src
 
 ** Working with arrays
-:PROPERTIES:
-:CUSTOM_ID: working-with-arrays
-:END:
 
 #+begin_src language-bash
 echo "${Fruits[0]}"           # Element #0
@@ -611,9 +490,6 @@ echo "${!Fruits[@]}"          # Keys of all elements, space-separated
 #+end_src
 
 ** Operations
-:PROPERTIES:
-:CUSTOM_ID: operations
-:END:
 
 #+begin_src language-bash
 Fruits=("${Fruits[@]}" "Watermelon")    # Push
@@ -626,9 +502,6 @@ words=($(< datafile))                   # From file (split by IFS)
 #+end_src
 
 ** Iteration
-:PROPERTIES:
-:CUSTOM_ID: iteration
-:END:
 
 #+begin_src language-bash
 for i in "${arrayName[@]}"; do
@@ -637,14 +510,8 @@ done
 #+end_src
 
 * Dictionaries
-:PROPERTIES:
-:CUSTOM_ID: dictionaries
-:END:
 
 ** Defining
-:PROPERTIES:
-:CUSTOM_ID: defining
-:END:
 
 #+begin_src language-bash
 declare -A sounds
@@ -660,9 +527,6 @@ sounds[wolf]="howl"
 Declares =sound= as a Dictionary object (aka associative array).
 
 ** Working with dictionaries
-:PROPERTIES:
-:CUSTOM_ID: working-with-dictionaries
-:END:
 
 #+begin_src language-bash
 echo "${sounds[dog]}" # Dog's sound
@@ -673,14 +537,8 @@ unset sounds[dog]     # Delete dog
 #+end_src
 
 ** Iteration
-:PROPERTIES:
-:CUSTOM_ID: iteration-1
-:END:
 
 *** Iterate over values
-:PROPERTIES:
-:CUSTOM_ID: iterate-over-values
-:END:
 #+begin_src language-bash
 for val in "${sounds[@]}"; do
   echo "$val"
@@ -688,9 +546,6 @@ done
 #+end_src
 
 *** Iterate over keys
-:PROPERTIES:
-:CUSTOM_ID: iterate-over-keys
-:END:
 #+begin_src language-bash
 for key in "${!sounds[@]}"; do
   echo "$key"
@@ -698,14 +553,8 @@ done
 #+end_src
 
 * Options
-:PROPERTIES:
-:CUSTOM_ID: options
-:END:
 
 ** Options
-:PROPERTIES:
-:CUSTOM_ID: options-1
-:END:
 
 #+begin_src language-bash
 set -o noclobber  # Avoid overlay files (echo "hi" > foo)
@@ -715,9 +564,6 @@ set -o nounset    # Exposes unset variables
 #+end_src
 
 ** Glob options
-:PROPERTIES:
-:CUSTOM_ID: glob-options
-:END:
 
 #+begin_src language-bash
 shopt -s nullglob    # Non-matching globs are removed  ('*.foo' => '')
@@ -731,14 +577,8 @@ Set =GLOBIGNORE= as a colon-separated list of patterns to be removed
 from glob matches.
 
 * History
-:PROPERTIES:
-:CUSTOM_ID: history
-:END:
 
 ** Commands
-:PROPERTIES:
-:CUSTOM_ID: commands
-:END:
 
 | Command               | Description                               |
 |-----------------------+-------------------------------------------|
@@ -746,9 +586,6 @@ from glob matches.
 | =shopt -s histverify= | Don't execute expanded result immediately |
 
 ** Expansions
-:PROPERTIES:
-:CUSTOM_ID: expansions
-:END:
 
 | Expression   | Description                                          |
 |--------------+------------------------------------------------------|
@@ -759,9 +596,6 @@ from glob matches.
 | =!<command>= | Expand most recent invocation of command =<command>= |
 
 ** Operations
-:PROPERTIES:
-:CUSTOM_ID: operations-1
-:END:
 
 | Code                 | Description                                                           |
 |----------------------+-----------------------------------------------------------------------|
@@ -774,9 +608,6 @@ from glob matches.
 =!!= and =!$= can be replaced with any valid expansion.
 
 ** Slices
-:PROPERTIES:
-:CUSTOM_ID: slices
-:END:
 
 | Code     | Description                                                                              |
 |----------+------------------------------------------------------------------------------------------|
@@ -790,14 +621,8 @@ from glob matches.
 etc.
 
 * Miscellaneous
-:PROPERTIES:
-:CUSTOM_ID: miscellaneous
-:END:
 
 ** Numeric calculations
-:PROPERTIES:
-:CUSTOM_ID: numeric-calculations
-:END:
 
 #+begin_src language-bash
 $((a + 200))      # Add 200 to $a
@@ -813,9 +638,6 @@ count+=1          # Increment
 #+end_src
 
 ** Subshells
-:PROPERTIES:
-:CUSTOM_ID: subshells
-:END:
 
 #+begin_src language-bash
 (cd somedir; echo "I'm now in $PWD")
@@ -823,9 +645,6 @@ pwd # still in first directory
 #+end_src
 
 ** Redirection
-:PROPERTIES:
-:CUSTOM_ID: redirection
-:END:
 
 #+begin_src language-bash
 python hello.py > output.txt            # stdout to (file)
@@ -844,9 +663,6 @@ diff <(ls -r) <(ls)            # Compare two stdout without files
 #+end_src
 
 ** Inspecting commands
-:PROPERTIES:
-:CUSTOM_ID: inspecting-commands
-:END:
 
 #+begin_src language-bash
 command -V cd
@@ -854,9 +670,6 @@ command -V cd
 #+end_src
 
 ** Trap errors
-:PROPERTIES:
-:CUSTOM_ID: trap-errors
-:END:
 
 #+begin_src language-bash
 trap 'echo Error at about $LINENO' ERR
@@ -874,9 +687,6 @@ trap traperr ERR
 #+end_src
 
 ** Case/switch
-:PROPERTIES:
-:CUSTOM_ID: caseswitch
-:END:
 
 #+begin_src language-bash
 case "$1" in
@@ -891,18 +701,12 @@ esac
 #+end_src
 
 ** Source relative
-:PROPERTIES:
-:CUSTOM_ID: source-relative
-:END:
 
 #+begin_src language-bash
 source "${0%/*}/../share/foo.sh"
 #+end_src
 
 ** printf
-:PROPERTIES:
-:CUSTOM_ID: printf
-:END:
 
 #+begin_src language-bash
 printf "Hello %s, I'm %s" Sven Olga
@@ -920,9 +724,6 @@ printf '%i+%i=%i\n' 1 2 3  4 5 9
 #+end_src
 
 ** Transform strings
-:PROPERTIES:
-:CUSTOM_ID: transform-strings
-:END:
 
 | Command option | Description                                         |
 |----------------+-----------------------------------------------------|
@@ -938,27 +739,18 @@ printf '%i+%i=%i\n' 1 2 3  4 5 9
 | =[:alnum:]=    | All letters and digits                              |
 
 *** Example
-:PROPERTIES:
-:CUSTOM_ID: example-2
-:END:
 #+begin_src language-bash
 echo "Welcome To Devhints" | tr '[:lower:]' '[:upper:]'
 WELCOME TO DEVHINTS
 #+end_src
 
 ** Directory of script
-:PROPERTIES:
-:CUSTOM_ID: directory-of-script
-:END:
 
 #+begin_src language-bash
 dir=${0%/*}
 #+end_src
 
 ** Getting options
-:PROPERTIES:
-:CUSTOM_ID: getting-options
-:END:
 
 #+begin_src language-bash
 while [[ "$1" =~ ^- && ! "$1" == "--" ]]; do case $1 in
@@ -977,9 +769,6 @@ if [[ "$1" == '--' ]]; then shift; fi
 #+end_src
 
 ** Heredoc
-:PROPERTIES:
-:CUSTOM_ID: heredoc
-:END:
 
 #+begin_src language-sh
 cat <<END
@@ -992,9 +781,6 @@ See
 [[https://www.gnu.org/software/bash/manual/html_node/Redirections.html#Here-Documents][Bash Reference Manual]].
 
 ** Herestring
-:PROPERTIES:
-:CUSTOM_ID: herestring
-:END:
 
 #+begin_src language-sh
 tr '[:lower:]' '[:upper:]' <<< "Will be uppercased, even $variable"
@@ -1005,9 +791,6 @@ See
 [[https://www.gnu.org/software/bash/manual/html_node/Redirections.html#Here-Strings][Bash Reference Manual]].
 
 ** Process substitution
-:PROPERTIES:
-:CUSTOM_ID: process-substitution
-:END:
 
 #+begin_src language-sh
 # loop on myfunc output lines
@@ -1024,9 +807,6 @@ treated as a file. See
 [[https://www.gnu.org/software/bash/manual/html_node/Process-Substitution.html][Bash Reference Manual]].
 
 ** Reading input
-:PROPERTIES:
-:CUSTOM_ID: reading-input
-:END:
 
 #+begin_src language-bash
 echo -n "Proceed? [y/n]: "
@@ -1041,9 +821,6 @@ read -n 1 ans    # Just one character
 #+end_src
 
 ** Special variables
-:PROPERTIES:
-:CUSTOM_ID: special-variables
-:END:
 
 | Expression         | Description                            |
 |--------------------+----------------------------------------|
@@ -1058,9 +835,6 @@ See
 [[https://web.archive.org/web/20230318164746/https://wiki.bash-hackers.org/syntax/shellvars#special_parameters_and_shell_variables][Special parameters]].
 
 ** Go to previous directory
-:PROPERTIES:
-:CUSTOM_ID: go-to-previous-directory
-:END:
 
 #+begin_src language-bash
 pwd # /home/user/foo
@@ -1071,9 +845,6 @@ pwd # /home/user/foo
 #+end_src
 
 ** Check for command's result
-:PROPERTIES:
-:CUSTOM_ID: check-for-commands-result
-:END:
 
 #+begin_src language-bash
 if ping -c 1 google.com; then
@@ -1082,9 +853,6 @@ fi
 #+end_src
 
 ** Grep check
-:PROPERTIES:
-:CUSTOM_ID: grep-check
-:END:
 
 #+begin_src language-bash
 if grep -q 'foo' ~/.bash_history; then
@@ -1093,16 +861,9 @@ fi
 #+end_src
 
 * Also see
-:PROPERTIES:
-:CUSTOM_ID: also-see
-:END:
 
-- [[https://web.archive.org/web/20230406205817/https://wiki.bash-hackers.org/][Bash-hackers wiki]]
-  /(bash-hackers.org)/
-- [[https://web.archive.org/web/20230318164746/https://wiki.bash-hackers.org/syntax/shellvars][Shell vars]]
-  /(bash-hackers.org)/
-- [[https://learnxinyminutes.com/docs/bash/][Learn bash in y minutes]]
-  /(learnxinyminutes.com)/
-- [[http://mywiki.wooledge.org/BashGuide][Bash Guide]]
-  /(mywiki.wooledge.org)/
-- [[https://www.shellcheck.net/][ShellCheck]] /(shellcheck.net)/
+- [[https://web.archive.org/web/20230406205817/https://wiki.bash-hackers.org/][Bash-hackers wiki]] :: bash-hackers.org
+- [[https://web.archive.org/web/20230318164746/https://wiki.bash-hackers.org/syntax/shellvars][Shell vars]] :: bash-hackers.org
+- [[https://learnxinyminutes.com/docs/bash/][Learn bash in y minutes]] :: learnxinyminutes.com
+- [[http://mywiki.wooledge.org/BashGuide][Bash Guide]] :: mywiki.wooledge.org
+- [[https://www.shellcheck.net/][ShellCheck]] :: shellcheck.net

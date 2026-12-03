@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-01 Tue 13:44 -->
+<!-- 2026-12-03 Thu 01:31 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Bash scripting cheatsheet</title>
@@ -199,13 +199,13 @@
 <body>
 <div id="content" class="content">
 <h1 class="title">Bash scripting cheatsheet</h1>
-<div id="outline-container-getting-started" class="outline-2">
-<h2 id="getting-started">Getting started</h2>
-<div class="outline-text-2" id="text-getting-started">
+<div id="outline-container-orgd629162" class="outline-2">
+<h2 id="orgd629162">Getting started</h2>
+<div class="outline-text-2" id="text-orgd629162">
 </div>
-<div id="outline-container-introduction" class="outline-3">
-<h3 id="introduction">Introduction</h3>
-<div class="outline-text-3" id="text-introduction">
+<div id="outline-container-org2974459" class="outline-3">
+<h3 id="org2974459">Introduction</h3>
+<div class="outline-text-3" id="text-org2974459">
 <p>
 This is a quick reference to getting started with Bash scripting.
 </p>
@@ -220,9 +220,9 @@ This is a quick reference to getting started with Bash scripting.
 </ul>
 </div>
 </div>
-<div id="outline-container-example" class="outline-3">
-<h3 id="example">Example</h3>
-<div class="outline-text-3" id="text-example">
+<div id="outline-container-org38630c9" class="outline-3">
+<h3 id="org38630c9">Example</h3>
+<div class="outline-text-3" id="text-org38630c9">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>#!/usr/bin/env bash
 
@@ -232,9 +232,9 @@ echo "Hello $name!"
 </div>
 </div>
 </div>
-<div id="outline-container-variables" class="outline-3">
-<h3 id="variables">Variables</h3>
-<div class="outline-text-3" id="text-variables">
+<div id="outline-container-org2f737bc" class="outline-3">
+<h3 id="org2f737bc">Variables</h3>
+<div class="outline-text-3" id="text-org2f737bc">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>name="John"
 echo $name  # see below
@@ -256,9 +256,9 @@ cp -$options $wildcard /tmp
 </div>
 </div>
 </div>
-<div id="outline-container-string-quotes" class="outline-3">
-<h3 id="string-quotes">String quotes</h3>
-<div class="outline-text-3" id="text-string-quotes">
+<div id="outline-container-org4f7854e" class="outline-3">
+<h3 id="org4f7854e">String quotes</h3>
+<div class="outline-text-3" id="text-org4f7854e">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>name="John"
 echo "Hi $name"  #=&gt; Hi John
@@ -267,9 +267,9 @@ echo 'Hi $name'  #=&gt; Hi $name
 </div>
 </div>
 </div>
-<div id="outline-container-shell-execution" class="outline-3">
-<h3 id="shell-execution">Shell execution</h3>
-<div class="outline-text-3" id="text-shell-execution">
+<div id="outline-container-org7cd6a0f" class="outline-3">
+<h3 id="org7cd6a0f">Shell execution</h3>
+<div class="outline-text-3" id="text-org7cd6a0f">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>echo "I'm in $(pwd)"
 echo "I'm in `pwd`"  # obsolescent
@@ -283,9 +283,9 @@ See
 </p>
 </div>
 </div>
-<div id="outline-container-conditional-execution" class="outline-3">
-<h3 id="conditional-execution">Conditional execution</h3>
-<div class="outline-text-3" id="text-conditional-execution">
+<div id="outline-container-org98e08f5" class="outline-3">
+<h3 id="org98e08f5">Conditional execution</h3>
+<div class="outline-text-3" id="text-org98e08f5">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>git commit &amp;&amp; git push
 git commit || echo "Commit failed"
@@ -293,9 +293,9 @@ git commit || echo "Commit failed"
 </div>
 </div>
 </div>
-<div id="outline-container-functions-example" class="outline-3">
-<h3 id="functions-example">Functions</h3>
-<div class="outline-text-3" id="text-functions-example">
+<div id="outline-container-orgc49da15" class="outline-3">
+<h3 id="orgc49da15">Functions</h3>
+<div class="outline-text-3" id="text-orgc49da15">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>get_name() {
   echo "John"
@@ -306,13 +306,13 @@ echo "You are $(get_name)"
 </div>
 
 <p>
-See: <a href="#functions">Functions</a>
+See: 
 </p>
 </div>
 </div>
-<div id="outline-container-conditionals-example" class="outline-3">
-<h3 id="conditionals-example">Conditionals</h3>
-<div class="outline-text-3" id="text-conditionals-example">
+<div id="outline-container-orgb0bd3e7" class="outline-3">
+<h3 id="orgb0bd3e7">Conditionals</h3>
+<div class="outline-text-3" id="text-orgb0bd3e7">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>if [[ -z "$string" ]]; then
   echo "String is empty"
@@ -323,13 +323,13 @@ fi
 </div>
 
 <p>
-See: <a href="#conditionals">Conditionals</a>
+See: 
 </p>
 </div>
 </div>
-<div id="outline-container-strict-mode" class="outline-3">
-<h3 id="strict-mode">Strict mode</h3>
-<div class="outline-text-3" id="text-strict-mode">
+<div id="outline-container-org8217156" class="outline-3">
+<h3 id="org8217156">Strict mode</h3>
+<div class="outline-text-3" id="text-org8217156">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>set -euo pipefail
 IFS=$'\n\t'
@@ -342,9 +342,9 @@ See:
 </p>
 </div>
 </div>
-<div id="outline-container-brace-expansion" class="outline-3">
-<h3 id="brace-expansion">Brace expansion</h3>
-<div class="outline-text-3" id="text-brace-expansion">
+<div id="outline-container-org1a188ff" class="outline-3">
+<h3 id="org1a188ff">Brace expansion</h3>
+<div class="outline-text-3" id="text-org1a188ff">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>echo {A,B}.js
 </code></pre>
@@ -394,13 +394,13 @@ See:
 </div>
 </div>
 </div>
-<div id="outline-container-parameter-expansions" class="outline-2">
-<h2 id="parameter-expansions">Parameter expansions</h2>
-<div class="outline-text-2" id="text-parameter-expansions">
+<div id="outline-container-orgf6c64e3" class="outline-2">
+<h2 id="orgf6c64e3">Parameter expansions</h2>
+<div class="outline-text-2" id="text-orgf6c64e3">
 </div>
-<div id="outline-container-basics" class="outline-3">
-<h3 id="basics">Basics</h3>
-<div class="outline-text-3" id="text-basics">
+<div id="outline-container-org0983454" class="outline-3">
+<h3 id="org0983454">Basics</h3>
+<div class="outline-text-3" id="text-org0983454">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>name="John"
 echo "${name}"
@@ -457,9 +457,9 @@ dir=${src%/*}     #=&gt; "/path/to" (dirpath)
 </div>
 </div>
 </div>
-<div id="outline-container-prefix-name-expansion" class="outline-3">
-<h3 id="prefix-name-expansion">Prefix name expansion</h3>
-<div class="outline-text-3" id="text-prefix-name-expansion">
+<div id="outline-container-orgf165a09" class="outline-3">
+<h3 id="orgf165a09">Prefix name expansion</h3>
+<div class="outline-text-3" id="text-orgf165a09">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>prefix_a=one
 prefix_b=two
@@ -469,9 +469,9 @@ prefix_a prefix_b
 </div>
 </div>
 </div>
-<div id="outline-container-indirection" class="outline-3">
-<h3 id="indirection">Indirection</h3>
-<div class="outline-text-3" id="text-indirection">
+<div id="outline-container-org1524989" class="outline-3">
+<h3 id="org1524989">Indirection</h3>
+<div class="outline-text-3" id="text-org1524989">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>name=joe
 pointer=name
@@ -481,9 +481,9 @@ joe
 </div>
 </div>
 </div>
-<div id="outline-container-substitution" class="outline-3">
-<h3 id="substitution">Substitution</h3>
-<div class="outline-text-3" id="text-substitution">
+<div id="outline-container-org30b5dbf" class="outline-3">
+<h3 id="org30b5dbf">Substitution</h3>
+<div class="outline-text-3" id="text-org30b5dbf">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -552,9 +552,9 @@ joe
 </table>
 </div>
 </div>
-<div id="outline-container-comments" class="outline-3">
-<h3 id="comments">Comments</h3>
-<div class="outline-text-3" id="text-comments">
+<div id="outline-container-orgf46d6fa" class="outline-3">
+<h3 id="orgf46d6fa">Comments</h3>
+<div class="outline-text-3" id="text-orgf46d6fa">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code># Single line comment
 </code></pre>
@@ -570,9 +570,9 @@ comment
 </div>
 </div>
 </div>
-<div id="outline-container-substrings" class="outline-3">
-<h3 id="substrings">Substrings</h3>
-<div class="outline-text-3" id="text-substrings">
+<div id="outline-container-org312e05a" class="outline-3">
+<h3 id="org312e05a">Substrings</h3>
+<div class="outline-text-3" id="text-org312e05a">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -601,9 +601,9 @@ comment
 </table>
 </div>
 </div>
-<div id="outline-container-length" class="outline-3">
-<h3 id="length">Length</h3>
-<div class="outline-text-3" id="text-length">
+<div id="outline-container-org7de740e" class="outline-3">
+<h3 id="org7de740e">Length</h3>
+<div class="outline-text-3" id="text-org7de740e">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -627,9 +627,9 @@ comment
 </table>
 </div>
 </div>
-<div id="outline-container-manipulation" class="outline-3">
-<h3 id="manipulation">Manipulation</h3>
-<div class="outline-text-3" id="text-manipulation">
+<div id="outline-container-org5593464" class="outline-3">
+<h3 id="org5593464">Manipulation</h3>
+<div class="outline-text-3" id="text-org5593464">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>str="HELLO WORLD!"
 echo "${str,}"   #=&gt; "hELLO WORLD!" (lowercase 1st letter)
@@ -642,9 +642,9 @@ echo "${str^^}"  #=&gt; "HELLO WORLD!" (all uppercase)
 </div>
 </div>
 </div>
-<div id="outline-container-default-values" class="outline-3">
-<h3 id="default-values">Default values</h3>
-<div class="outline-text-3" id="text-default-values">
+<div id="outline-container-org1b51018" class="outline-3">
+<h3 id="org1b51018">Default values</h3>
+<div class="outline-text-3" id="text-org1b51018">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -689,13 +689,13 @@ expands to <code>val</code> if unset otherwise <code>$foo</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-loops" class="outline-2">
-<h2 id="loops">Loops</h2>
-<div class="outline-text-2" id="text-loops">
+<div id="outline-container-org3cd17c1" class="outline-2">
+<h2 id="org3cd17c1">Loops</h2>
+<div class="outline-text-2" id="text-org3cd17c1">
 </div>
-<div id="outline-container-basic-for-loop" class="outline-3">
-<h3 id="basic-for-loop">Basic for loop</h3>
-<div class="outline-text-3" id="text-basic-for-loop">
+<div id="outline-container-org1195fef" class="outline-3">
+<h3 id="org1195fef">Basic for loop</h3>
+<div class="outline-text-3" id="text-org1195fef">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for i in /etc/rc.*; do
   echo "$i"
@@ -704,9 +704,9 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-c-like-for-loop" class="outline-3">
-<h3 id="c-like-for-loop">C-like for loop</h3>
-<div class="outline-text-3" id="text-c-like-for-loop">
+<div id="outline-container-orga55f5e4" class="outline-3">
+<h3 id="orga55f5e4">C-like for loop</h3>
+<div class="outline-text-3" id="text-orga55f5e4">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for ((i = 0 ; i &lt; 100 ; i++)); do
   echo "$i"
@@ -715,9 +715,9 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-ranges" class="outline-3">
-<h3 id="ranges">Ranges</h3>
-<div class="outline-text-3" id="text-ranges">
+<div id="outline-container-org2ba7a5b" class="outline-3">
+<h3 id="org2ba7a5b">Ranges</h3>
+<div class="outline-text-3" id="text-org2ba7a5b">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for i in {1..5}; do
     echo "Welcome $i"
@@ -725,9 +725,9 @@ done
 </code></pre>
 </div>
 </div>
-<div id="outline-container-with-step-size" class="outline-4">
-<h4 id="with-step-size">With step size</h4>
-<div class="outline-text-4" id="text-with-step-size">
+<div id="outline-container-org667bc9d" class="outline-4">
+<h4 id="org667bc9d">With step size</h4>
+<div class="outline-text-4" id="text-org667bc9d">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for i in {5..50..5}; do
     echo "Welcome $i"
@@ -737,9 +737,9 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-reading-lines" class="outline-3">
-<h3 id="reading-lines">Reading lines</h3>
-<div class="outline-text-3" id="text-reading-lines">
+<div id="outline-container-org9375b47" class="outline-3">
+<h3 id="org9375b47">Reading lines</h3>
+<div class="outline-text-3" id="text-org9375b47">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>while read -r line; do
   echo "$line"
@@ -748,9 +748,9 @@ done &lt;file.txt
 </div>
 </div>
 </div>
-<div id="outline-container-forever" class="outline-3">
-<h3 id="forever">Forever</h3>
-<div class="outline-text-3" id="text-forever">
+<div id="outline-container-org1edb548" class="outline-3">
+<h3 id="org1edb548">Forever</h3>
+<div class="outline-text-3" id="text-org1edb548">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>while true; do
   ···
@@ -760,13 +760,13 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-functions" class="outline-2">
-<h2 id="functions">Functions</h2>
-<div class="outline-text-2" id="text-functions">
+<div id="outline-container-orgc90a6b5" class="outline-2">
+<h2 id="orgc90a6b5">Functions</h2>
+<div class="outline-text-2" id="text-orgc90a6b5">
 </div>
-<div id="outline-container-defining-functions" class="outline-3">
-<h3 id="defining-functions">Defining functions</h3>
-<div class="outline-text-3" id="text-defining-functions">
+<div id="outline-container-orge30791b" class="outline-3">
+<h3 id="orge30791b">Defining functions</h3>
+<div class="outline-text-3" id="text-orge30791b">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>myfunc() {
     echo "hello $1"
@@ -788,9 +788,9 @@ function myfunc {
 </div>
 </div>
 </div>
-<div id="outline-container-returning-values" class="outline-3">
-<h3 id="returning-values">Returning values</h3>
-<div class="outline-text-3" id="text-returning-values">
+<div id="outline-container-org1fa4160" class="outline-3">
+<h3 id="org1fa4160">Returning values</h3>
+<div class="outline-text-3" id="text-org1fa4160">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>myfunc() {
     local myresult='some value'
@@ -805,9 +805,9 @@ function myfunc {
 </div>
 </div>
 </div>
-<div id="outline-container-raising-errors" class="outline-3">
-<h3 id="raising-errors">Raising errors</h3>
-<div class="outline-text-3" id="text-raising-errors">
+<div id="outline-container-org7997cfe" class="outline-3">
+<h3 id="org7997cfe">Raising errors</h3>
+<div class="outline-text-3" id="text-org7997cfe">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>myfunc() {
   return 1
@@ -825,9 +825,9 @@ fi
 </div>
 </div>
 </div>
-<div id="outline-container-arguments" class="outline-3">
-<h3 id="arguments">Arguments</h3>
-<div class="outline-text-3" id="text-arguments">
+<div id="outline-container-org67c1e85" class="outline-3">
+<h3 id="org67c1e85">Arguments</h3>
+<div class="outline-text-3" id="text-org67c1e85">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -883,13 +883,13 @@ See
 </div>
 </div>
 </div>
-<div id="outline-container-conditionals" class="outline-2">
-<h2 id="conditionals">Conditionals</h2>
-<div class="outline-text-2" id="text-conditionals">
+<div id="outline-container-org5a14422" class="outline-2">
+<h2 id="org5a14422">Conditionals</h2>
+<div class="outline-text-2" id="text-org5a14422">
 </div>
-<div id="outline-container-conditions" class="outline-3">
-<h3 id="conditions">Conditions</h3>
-<div class="outline-text-3" id="text-conditions">
+<div id="outline-container-org3ba71e5" class="outline-3">
+<h3 id="org3ba71e5">Conditions</h3>
+<div class="outline-text-3" id="text-org3ba71e5">
 <p>
 Note that <code>[[</code> is actually a command/program that returns either <code>0</code>
 (true) or <code>1</code> (false). Any program that obeys the same logic (like all
@@ -974,9 +974,9 @@ see examples.
 </tbody>
 </table>
 </div>
-<div id="outline-container-more-conditions" class="outline-4">
-<h4 id="more-conditions">More conditions</h4>
-<div class="outline-text-4" id="text-more-conditions">
+<div id="outline-container-orgd232157" class="outline-4">
+<h4 id="orgd232157">More conditions</h4>
+<div class="outline-text-4" id="text-orgd232157">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1018,9 +1018,9 @@ see examples.
 </div>
 </div>
 </div>
-<div id="outline-container-file-conditions" class="outline-3">
-<h3 id="file-conditions">File conditions</h3>
-<div class="outline-text-3" id="text-file-conditions">
+<div id="outline-container-orge45a45d" class="outline-3">
+<h3 id="orge45a45d">File conditions</h3>
+<div class="outline-text-3" id="text-orge45a45d">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1094,9 +1094,9 @@ see examples.
 </table>
 </div>
 </div>
-<div id="outline-container-example-1" class="outline-3">
-<h3 id="example-1">Example</h3>
-<div class="outline-text-3" id="text-example-1">
+<div id="outline-container-org9d248ac" class="outline-3">
+<h3 id="org9d248ac">Example</h3>
+<div class="outline-text-3" id="text-org9d248ac">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code># String
 if [[ -z "$string" ]]; then
@@ -1145,13 +1145,13 @@ fi
 </div>
 </div>
 </div>
-<div id="outline-container-arrays" class="outline-2">
-<h2 id="arrays">Arrays</h2>
-<div class="outline-text-2" id="text-arrays">
+<div id="outline-container-org445987c" class="outline-2">
+<h2 id="org445987c">Arrays</h2>
+<div class="outline-text-2" id="text-org445987c">
 </div>
-<div id="outline-container-defining-arrays" class="outline-3">
-<h3 id="defining-arrays">Defining arrays</h3>
-<div class="outline-text-3" id="text-defining-arrays">
+<div id="outline-container-org5ab49d7" class="outline-3">
+<h3 id="org5ab49d7">Defining arrays</h3>
+<div class="outline-text-3" id="text-org5ab49d7">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>Fruits=('Apple' 'Banana' 'Orange')
 </code></pre>
@@ -1165,9 +1165,9 @@ Fruits[2]="Orange"
 </div>
 </div>
 </div>
-<div id="outline-container-working-with-arrays" class="outline-3">
-<h3 id="working-with-arrays">Working with arrays</h3>
-<div class="outline-text-3" id="text-working-with-arrays">
+<div id="outline-container-org71ed1fe" class="outline-3">
+<h3 id="org71ed1fe">Working with arrays</h3>
+<div class="outline-text-3" id="text-org71ed1fe">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>echo "${Fruits[0]}"           # Element #0
 echo "${Fruits[-1]}"          # Last element
@@ -1181,9 +1181,9 @@ echo "${!Fruits[@]}"          # Keys of all elements, space-separated
 </div>
 </div>
 </div>
-<div id="outline-container-operations" class="outline-3">
-<h3 id="operations">Operations</h3>
-<div class="outline-text-3" id="text-operations">
+<div id="outline-container-orga2eb804" class="outline-3">
+<h3 id="orga2eb804">Operations</h3>
+<div class="outline-text-3" id="text-orga2eb804">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>Fruits=("${Fruits[@]}" "Watermelon")    # Push
 Fruits+=('Watermelon')                  # Also Push
@@ -1196,9 +1196,9 @@ words=($(&lt; datafile))                   # From file (split by IFS)
 </div>
 </div>
 </div>
-<div id="outline-container-iteration" class="outline-3">
-<h3 id="iteration">Iteration</h3>
-<div class="outline-text-3" id="text-iteration">
+<div id="outline-container-orgf069555" class="outline-3">
+<h3 id="orgf069555">Iteration</h3>
+<div class="outline-text-3" id="text-orgf069555">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for i in "${arrayName[@]}"; do
   echo "$i"
@@ -1208,13 +1208,13 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-dictionaries" class="outline-2">
-<h2 id="dictionaries">Dictionaries</h2>
-<div class="outline-text-2" id="text-dictionaries">
+<div id="outline-container-orga55bea1" class="outline-2">
+<h2 id="orga55bea1">Dictionaries</h2>
+<div class="outline-text-2" id="text-orga55bea1">
 </div>
-<div id="outline-container-defining" class="outline-3">
-<h3 id="defining">Defining</h3>
-<div class="outline-text-3" id="text-defining">
+<div id="outline-container-org6990d96" class="outline-3">
+<h3 id="org6990d96">Defining</h3>
+<div class="outline-text-3" id="text-org6990d96">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>declare -A sounds
 </code></pre>
@@ -1233,9 +1233,9 @@ Declares <code>sound</code> as a Dictionary object (aka associative array).
 </p>
 </div>
 </div>
-<div id="outline-container-working-with-dictionaries" class="outline-3">
-<h3 id="working-with-dictionaries">Working with dictionaries</h3>
-<div class="outline-text-3" id="text-working-with-dictionaries">
+<div id="outline-container-org6c12e5a" class="outline-3">
+<h3 id="org6c12e5a">Working with dictionaries</h3>
+<div class="outline-text-3" id="text-org6c12e5a">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>echo "${sounds[dog]}" # Dog's sound
 echo "${sounds[@]}"   # All values
@@ -1246,13 +1246,13 @@ unset sounds[dog]     # Delete dog
 </div>
 </div>
 </div>
-<div id="outline-container-iteration-1" class="outline-3">
-<h3 id="iteration-1">Iteration</h3>
-<div class="outline-text-3" id="text-iteration-1">
+<div id="outline-container-org5e101f4" class="outline-3">
+<h3 id="org5e101f4">Iteration</h3>
+<div class="outline-text-3" id="text-org5e101f4">
 </div>
-<div id="outline-container-iterate-over-values" class="outline-4">
-<h4 id="iterate-over-values">Iterate over values</h4>
-<div class="outline-text-4" id="text-iterate-over-values">
+<div id="outline-container-orgf2e4d70" class="outline-4">
+<h4 id="orgf2e4d70">Iterate over values</h4>
+<div class="outline-text-4" id="text-orgf2e4d70">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for val in "${sounds[@]}"; do
   echo "$val"
@@ -1261,9 +1261,9 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-iterate-over-keys" class="outline-4">
-<h4 id="iterate-over-keys">Iterate over keys</h4>
-<div class="outline-text-4" id="text-iterate-over-keys">
+<div id="outline-container-orgb3559a0" class="outline-4">
+<h4 id="orgb3559a0">Iterate over keys</h4>
+<div class="outline-text-4" id="text-orgb3559a0">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>for key in "${!sounds[@]}"; do
   echo "$key"
@@ -1274,13 +1274,13 @@ done
 </div>
 </div>
 </div>
-<div id="outline-container-options" class="outline-2">
-<h2 id="options">Options</h2>
-<div class="outline-text-2" id="text-options">
+<div id="outline-container-orgf7f71a0" class="outline-2">
+<h2 id="orgf7f71a0">Options</h2>
+<div class="outline-text-2" id="text-orgf7f71a0">
 </div>
-<div id="outline-container-options-1" class="outline-3">
-<h3 id="options-1">Options</h3>
-<div class="outline-text-3" id="text-options-1">
+<div id="outline-container-orgbecc1a6" class="outline-3">
+<h3 id="orgbecc1a6">Options</h3>
+<div class="outline-text-3" id="text-orgbecc1a6">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>set -o noclobber  # Avoid overlay files (echo "hi" &gt; foo)
 set -o errexit    # Used to exit upon error, avoiding cascading errors
@@ -1290,9 +1290,9 @@ set -o nounset    # Exposes unset variables
 </div>
 </div>
 </div>
-<div id="outline-container-glob-options" class="outline-3">
-<h3 id="glob-options">Glob options</h3>
-<div class="outline-text-3" id="text-glob-options">
+<div id="outline-container-org7cbb190" class="outline-3">
+<h3 id="org7cbb190">Glob options</h3>
+<div class="outline-text-3" id="text-org7cbb190">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>shopt -s nullglob    # Non-matching globs are removed  ('*.foo' =&gt; '')
 shopt -s failglob    # Non-matching globs throw errors
@@ -1309,13 +1309,13 @@ from glob matches.
 </div>
 </div>
 </div>
-<div id="outline-container-history" class="outline-2">
-<h2 id="history">History</h2>
-<div class="outline-text-2" id="text-history">
+<div id="outline-container-org3e46331" class="outline-2">
+<h2 id="org3e46331">History</h2>
+<div class="outline-text-2" id="text-org3e46331">
 </div>
-<div id="outline-container-commands" class="outline-3">
-<h3 id="commands">Commands</h3>
-<div class="outline-text-3" id="text-commands">
+<div id="outline-container-org34de994" class="outline-3">
+<h3 id="org34de994">Commands</h3>
+<div class="outline-text-3" id="text-org34de994">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1344,9 +1344,9 @@ from glob matches.
 </table>
 </div>
 </div>
-<div id="outline-container-expansions" class="outline-3">
-<h3 id="expansions">Expansions</h3>
-<div class="outline-text-3" id="text-expansions">
+<div id="outline-container-org1f59d35" class="outline-3">
+<h3 id="org1f59d35">Expansions</h3>
+<div class="outline-text-3" id="text-org1f59d35">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1390,9 +1390,9 @@ from glob matches.
 </table>
 </div>
 </div>
-<div id="outline-container-operations-1" class="outline-3">
-<h3 id="operations-1">Operations</h3>
-<div class="outline-text-3" id="text-operations-1">
+<div id="outline-container-orge879772" class="outline-3">
+<h3 id="orge879772">Operations</h3>
+<div class="outline-text-3" id="text-orge879772">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1440,9 +1440,9 @@ from glob matches.
 </p>
 </div>
 </div>
-<div id="outline-container-slices" class="outline-3">
-<h3 id="slices">Slices</h3>
-<div class="outline-text-3" id="text-slices">
+<div id="outline-container-org822b397" class="outline-3">
+<h3 id="org822b397">Slices</h3>
+<div class="outline-text-3" id="text-org822b397">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1492,13 +1492,13 @@ etc.
 </div>
 </div>
 </div>
-<div id="outline-container-miscellaneous" class="outline-2">
-<h2 id="miscellaneous">Miscellaneous</h2>
-<div class="outline-text-2" id="text-miscellaneous">
+<div id="outline-container-org0e69d70" class="outline-2">
+<h2 id="org0e69d70">Miscellaneous</h2>
+<div class="outline-text-2" id="text-org0e69d70">
 </div>
-<div id="outline-container-numeric-calculations" class="outline-3">
-<h3 id="numeric-calculations">Numeric calculations</h3>
-<div class="outline-text-3" id="text-numeric-calculations">
+<div id="outline-container-org1b49665" class="outline-3">
+<h3 id="org1b49665">Numeric calculations</h3>
+<div class="outline-text-3" id="text-org1b49665">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>$((a + 200))      # Add 200 to $a
 </code></pre>
@@ -1516,9 +1516,9 @@ count+=1          # Increment
 </div>
 </div>
 </div>
-<div id="outline-container-subshells" class="outline-3">
-<h3 id="subshells">Subshells</h3>
-<div class="outline-text-3" id="text-subshells">
+<div id="outline-container-org8627dcd" class="outline-3">
+<h3 id="org8627dcd">Subshells</h3>
+<div class="outline-text-3" id="text-org8627dcd">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>(cd somedir; echo "I'm now in $PWD")
 pwd # still in first directory
@@ -1526,9 +1526,9 @@ pwd # still in first directory
 </div>
 </div>
 </div>
-<div id="outline-container-redirection" class="outline-3">
-<h3 id="redirection">Redirection</h3>
-<div class="outline-text-3" id="text-redirection">
+<div id="outline-container-orgc26afef" class="outline-3">
+<h3 id="orgc26afef">Redirection</h3>
+<div class="outline-text-3" id="text-orgc26afef">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>python hello.py &gt; output.txt            # stdout to (file)
 python hello.py &gt;&gt; output.txt           # stdout to (file), append
@@ -1548,9 +1548,9 @@ diff &lt;(ls -r) &lt;(ls)            # Compare two stdout without files
 </div>
 </div>
 </div>
-<div id="outline-container-inspecting-commands" class="outline-3">
-<h3 id="inspecting-commands">Inspecting commands</h3>
-<div class="outline-text-3" id="text-inspecting-commands">
+<div id="outline-container-orgec4c631" class="outline-3">
+<h3 id="orgec4c631">Inspecting commands</h3>
+<div class="outline-text-3" id="text-orgec4c631">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>command -V cd
 #=&gt; "cd is a function/alias/whatever"
@@ -1558,9 +1558,9 @@ diff &lt;(ls -r) &lt;(ls)            # Compare two stdout without files
 </div>
 </div>
 </div>
-<div id="outline-container-trap-errors" class="outline-3">
-<h3 id="trap-errors">Trap errors</h3>
-<div class="outline-text-3" id="text-trap-errors">
+<div id="outline-container-org24f6562" class="outline-3">
+<h3 id="org24f6562">Trap errors</h3>
+<div class="outline-text-3" id="text-org24f6562">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>trap 'echo Error at about $LINENO' ERR
 </code></pre>
@@ -1581,9 +1581,9 @@ trap traperr ERR
 </div>
 </div>
 </div>
-<div id="outline-container-caseswitch" class="outline-3">
-<h3 id="caseswitch">Case/switch</h3>
-<div class="outline-text-3" id="text-caseswitch">
+<div id="outline-container-org43a265f" class="outline-3">
+<h3 id="org43a265f">Case/switch</h3>
+<div class="outline-text-3" id="text-org43a265f">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>case "$1" in
   start | up)
@@ -1598,18 +1598,18 @@ esac
 </div>
 </div>
 </div>
-<div id="outline-container-source-relative" class="outline-3">
-<h3 id="source-relative">Source relative</h3>
-<div class="outline-text-3" id="text-source-relative">
+<div id="outline-container-org03f4624" class="outline-3">
+<h3 id="org03f4624">Source relative</h3>
+<div class="outline-text-3" id="text-org03f4624">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>source "${0%/*}/../share/foo.sh"
 </code></pre>
 </div>
 </div>
 </div>
-<div id="outline-container-printf" class="outline-3">
-<h3 id="printf">printf</h3>
-<div class="outline-text-3" id="text-printf">
+<div id="outline-container-orgba27435" class="outline-3">
+<h3 id="orgba27435">printf</h3>
+<div class="outline-text-3" id="text-orgba27435">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>printf "Hello %s, I'm %s" Sven Olga
 #=&gt; "Hello Sven, I'm Olga
@@ -1627,9 +1627,9 @@ printf '%i+%i=%i\n' 1 2 3  4 5 9
 </div>
 </div>
 </div>
-<div id="outline-container-transform-strings" class="outline-3">
-<h3 id="transform-strings">Transform strings</h3>
-<div class="outline-text-3" id="text-transform-strings">
+<div id="outline-container-orgdb2b7bb" class="outline-3">
+<h3 id="orgdb2b7bb">Transform strings</h3>
+<div class="outline-text-3" id="text-orgdb2b7bb">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1697,9 +1697,9 @@ printf '%i+%i=%i\n' 1 2 3  4 5 9
 </tbody>
 </table>
 </div>
-<div id="outline-container-example-2" class="outline-4">
-<h4 id="example-2">Example</h4>
-<div class="outline-text-4" id="text-example-2">
+<div id="outline-container-orgc9e27cd" class="outline-4">
+<h4 id="orgc9e27cd">Example</h4>
+<div class="outline-text-4" id="text-orgc9e27cd">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>echo "Welcome To Devhints" | tr '[:lower:]' '[:upper:]'
 WELCOME TO DEVHINTS
@@ -1708,18 +1708,18 @@ WELCOME TO DEVHINTS
 </div>
 </div>
 </div>
-<div id="outline-container-directory-of-script" class="outline-3">
-<h3 id="directory-of-script">Directory of script</h3>
-<div class="outline-text-3" id="text-directory-of-script">
+<div id="outline-container-orgdb90bb3" class="outline-3">
+<h3 id="orgdb90bb3">Directory of script</h3>
+<div class="outline-text-3" id="text-orgdb90bb3">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>dir=${0%/*}
 </code></pre>
 </div>
 </div>
 </div>
-<div id="outline-container-getting-options" class="outline-3">
-<h3 id="getting-options">Getting options</h3>
-<div class="outline-text-3" id="text-getting-options">
+<div id="outline-container-org32b13d7" class="outline-3">
+<h3 id="org32b13d7">Getting options</h3>
+<div class="outline-text-3" id="text-org32b13d7">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>while [[ "$1" =~ ^- &amp;&amp; ! "$1" == "--" ]]; do case $1 in
   -V | --version )
@@ -1738,9 +1738,9 @@ if [[ "$1" == '--' ]]; then shift; fi
 </div>
 </div>
 </div>
-<div id="outline-container-heredoc" class="outline-3">
-<h3 id="heredoc">Heredoc</h3>
-<div class="outline-text-3" id="text-heredoc">
+<div id="outline-container-orgbae88f3" class="outline-3">
+<h3 id="orgbae88f3">Heredoc</h3>
+<div class="outline-text-3" id="text-orgbae88f3">
 <div class="org-src-container">
 <pre class="src src-language-sh"><code>cat &lt;&lt;END
 hello world
@@ -1755,9 +1755,9 @@ See
 </p>
 </div>
 </div>
-<div id="outline-container-herestring" class="outline-3">
-<h3 id="herestring">Herestring</h3>
-<div class="outline-text-3" id="text-herestring">
+<div id="outline-container-org5e98627" class="outline-3">
+<h3 id="org5e98627">Herestring</h3>
+<div class="outline-text-3" id="text-org5e98627">
 <div class="org-src-container">
 <pre class="src src-language-sh"><code>tr '[:lower:]' '[:upper:]' &lt;&lt;&lt; "Will be uppercased, even $variable"
 </code></pre>
@@ -1770,9 +1770,9 @@ See
 </p>
 </div>
 </div>
-<div id="outline-container-process-substitution" class="outline-3">
-<h3 id="process-substitution">Process substitution</h3>
-<div class="outline-text-3" id="text-process-substitution">
+<div id="outline-container-org40cee77" class="outline-3">
+<h3 id="org40cee77">Process substitution</h3>
+<div class="outline-text-3" id="text-org40cee77">
 <div class="org-src-container">
 <pre class="src src-language-sh"><code># loop on myfunc output lines
 while read -r line; do
@@ -1791,9 +1791,9 @@ treated as a file. See
 </p>
 </div>
 </div>
-<div id="outline-container-reading-input" class="outline-3">
-<h3 id="reading-input">Reading input</h3>
-<div class="outline-text-3" id="text-reading-input">
+<div id="outline-container-org2e03c4e" class="outline-3">
+<h3 id="org2e03c4e">Reading input</h3>
+<div class="outline-text-3" id="text-org2e03c4e">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>echo -n "Proceed? [y/n]: "
 read -r ans
@@ -1811,9 +1811,9 @@ The <code>-r</code> option disables a peculiar legacy behavior with backslashes.
 </div>
 </div>
 </div>
-<div id="outline-container-special-variables" class="outline-3">
-<h3 id="special-variables">Special variables</h3>
-<div class="outline-text-3" id="text-special-variables">
+<div id="outline-container-org7ae70a6" class="outline-3">
+<h3 id="org7ae70a6">Special variables</h3>
+<div class="outline-text-3" id="text-org7ae70a6">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -1867,9 +1867,9 @@ See
 </p>
 </div>
 </div>
-<div id="outline-container-go-to-previous-directory" class="outline-3">
-<h3 id="go-to-previous-directory">Go to previous directory</h3>
-<div class="outline-text-3" id="text-go-to-previous-directory">
+<div id="outline-container-orgb764277" class="outline-3">
+<h3 id="orgb764277">Go to previous directory</h3>
+<div class="outline-text-3" id="text-orgb764277">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>pwd # /home/user/foo
 cd bar/
@@ -1880,9 +1880,9 @@ pwd # /home/user/foo
 </div>
 </div>
 </div>
-<div id="outline-container-check-for-commands-result" class="outline-3">
-<h3 id="check-for-commands-result">Check for command's result</h3>
-<div class="outline-text-3" id="text-check-for-commands-result">
+<div id="outline-container-orgf268f71" class="outline-3">
+<h3 id="orgf268f71">Check for command's result</h3>
+<div class="outline-text-3" id="text-orgf268f71">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>if ping -c 1 google.com; then
   echo "It appears you have a working internet connection"
@@ -1891,9 +1891,9 @@ fi
 </div>
 </div>
 </div>
-<div id="outline-container-grep-check" class="outline-3">
-<h3 id="grep-check">Grep check</h3>
-<div class="outline-text-3" id="text-grep-check">
+<div id="outline-container-org4cd6259" class="outline-3">
+<h3 id="org4cd6259">Grep check</h3>
+<div class="outline-text-3" id="text-org4cd6259">
 <div class="org-src-container">
 <pre class="src src-language-bash"><code>if grep -q 'foo' ~/.bash_history; then
   echo "You appear to have typed 'foo' in the past"
@@ -1903,26 +1903,22 @@ fi
 </div>
 </div>
 </div>
-<div id="outline-container-also-see" class="outline-2">
-<h2 id="also-see">Also see</h2>
-<div class="outline-text-2" id="text-also-see">
-<ul class="org-ul">
-<li><a href="https://web.archive.org/web/20230406205817/https://wiki.bash-hackers.org/">Bash-hackers wiki</a>
-<i>(bash-hackers.org)</i></li>
-<li><a href="https://web.archive.org/web/20230318164746/https://wiki.bash-hackers.org/syntax/shellvars">Shell vars</a>
-<i>(bash-hackers.org)</i></li>
-<li><a href="https://learnxinyminutes.com/docs/bash/">Learn bash in y minutes</a>
-<i>(learnxinyminutes.com)</i></li>
-<li><a href="http://mywiki.wooledge.org/BashGuide">Bash Guide</a>
-<i>(mywiki.wooledge.org)</i></li>
-<li><a href="https://www.shellcheck.net/">ShellCheck</a> <i>(shellcheck.net)</i></li>
-</ul>
+<div id="outline-container-org0b74e3b" class="outline-2">
+<h2 id="org0b74e3b">Also see</h2>
+<div class="outline-text-2" id="text-org0b74e3b">
+<dl class="org-dl">
+<dt><a href="https://web.archive.org/web/20230406205817/https://wiki.bash-hackers.org/">Bash-hackers wiki</a></dt><dd>bash-hackers.org</dd>
+<dt><a href="https://web.archive.org/web/20230318164746/https://wiki.bash-hackers.org/syntax/shellvars">Shell vars</a></dt><dd>bash-hackers.org</dd>
+<dt><a href="https://learnxinyminutes.com/docs/bash/">Learn bash in y minutes</a></dt><dd>learnxinyminutes.com</dd>
+<dt><a href="http://mywiki.wooledge.org/BashGuide">Bash Guide</a></dt><dd>mywiki.wooledge.org</dd>
+<dt><a href="https://www.shellcheck.net/">ShellCheck</a></dt><dd>shellcheck.net</dd>
+</dl>
 </div>
 </div>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: <a href="https://devhints.io/bash">devhints.io</a></p>
-<p class="date">Created: 2026-12-01 Tue 13:44</p>
+<p class="date">Created: 2026-12-03 Thu 01:31</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

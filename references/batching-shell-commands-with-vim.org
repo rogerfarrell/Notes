@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       1D9C6CA9-7017-4CC4-9D72-F24A16A2FA4A
+:END:
 #+title: Batching shell commands with Vim
 
 #+author: Vim Tips Wiki,

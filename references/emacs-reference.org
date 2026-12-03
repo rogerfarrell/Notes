@@ -1,18 +1,15 @@
-#+title: Emacs reference
-
-#+author: Roger Farrell
-* Using the minibuffer
 :PROPERTIES:
-:CUSTOM_ID: using-the-minibuffer
+:ID:       302D4E6D-5C91-4F99-BA5D-3546051678C6
 :END:
+#+title: Emacs reference
+#+author: Roger Farrell
+
+* Using the minibuffer
 | function                | key   | description                         |
 |-------------------------+-------+-------------------------------------|
 | =switch-to-completions= | =M-v= | opens and focuses completion window |
 
 * Spellcheck
-:PROPERTIES:
-:CUSTOM_ID: spellcheck
-:END:
 | function                             | key     | description               |
 |--------------------------------------+---------+---------------------------|
 | =flyspell-correct-word-before-point= | =C-c $= | correct word before point |

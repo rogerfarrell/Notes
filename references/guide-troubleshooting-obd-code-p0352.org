@@ -22,7 +22,6 @@ Note the position of cylinder 2 on the below graph.
 
 * Potential causes
 :PROPERTIES:
-:CUSTOM_ID: potential-causes
 :ID:       E3E0F718-F24C-4CAA-9B9B-687DF8D91D1B
 :END:
 - Defective ignition coil

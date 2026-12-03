@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       7D29D228-1C34-4516-82CF-FBB8636FBB0F
+:END:
 #+title: Guide: batch append suffix to filename in Bash
 
 #+author: Roger Farrell

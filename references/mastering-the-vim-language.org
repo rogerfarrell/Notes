@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       FC11D930-D27C-461D-B21D-A1CDFEBFCF08
+:END:
 #+title: Mastering the Vim language
 
 #+author: Chris Toomey,

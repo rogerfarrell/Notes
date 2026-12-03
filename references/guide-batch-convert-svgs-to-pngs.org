@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       28BAB183-1A43-4C06-A69D-F0A1B2688CD3
+:END:
 #+title: Guide: batch convert SVGs to PNGs
 
 While faithful to the title, this guide also serves as an demonstration

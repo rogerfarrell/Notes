@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       BEB5AC9F-5E3C-405A-94EF-25DBB4F88A9C
+:END:
 #+title: Netrw workflow
 
 #+author: =:help netrw-i=

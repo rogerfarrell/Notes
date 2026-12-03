@@ -1,17 +1,17 @@
 :PROPERTIES:
 :ID:       E516AEED-B077-4DA5-A864-0E1156BA2663
 :END:
-#+title: Shells
+#+title: 5e Shells
 
-- [[file:why-clis-are-better-for-humans.org]]
-- [[file:vim.org]]
+- [[file:3d.org][3d Vim]]
+- [[file:5c5.org][5c5 Why CLIs are better for humans]]
 
 --------------
 
-- [[file:references/bash-scripting-cheatsheet.org]]
-- [[file:references/change-image-color-profile-with-sips.org]]
-- [[file:references/guide-batch-convert-pdfs-to-jpgs.org]]
-- [[file:references/guide-batch-convert-svgs-to-pngs.org]]
-- [[file:references/guide-batch-append-suffix-to-filename-in-bash.org]]
-- [[file:references/navigating-around-in-your-shell.org]]
-- [[file:references/hledger-documentation.org]]
+- [[id:CC24313B-9F49-4914-97DC-85631E614E7F][Bash scripting cheatsheet]]
+- [[id:1B816E40-295D-44DA-90C2-2A0EBE3BD316][Change image color profile with sips]]
+- [[id:3B858E91-19DF-4AC4-8B5A-ACB6B0CEE4B2][Guide: batch convert PDFs to JPGs]]
+- [[id:28BAB183-1A43-4C06-A69D-F0A1B2688CD3][Guide: batch convert SVGs to PNGs]]
+- [[id:7D29D228-1C34-4516-82CF-FBB8636FBB0F][Guide: batch append suffix to filename in Bash]]
+- [[id:C5EEACBA-38AA-4758-97FF-10821804DDDF][Navigating around in your shell]]
+- [[id:7D1688AC-1935-48CE-81A3-CD675D7172C0][hledger documentation]]

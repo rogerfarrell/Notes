@@ -1,29 +1,20 @@
-#+title: hledger documentation
-
-#+author: [[https://hledger.org]]
-* Home [[https://hledger.org]]
 :PROPERTIES:
-:CUSTOM_ID: home-httpshledger.org
+:ID:       7D1688AC-1935-48CE-81A3-CD675D7172C0
 :END:
+#+title: hledger documentation
+#+author: [[https://hledger.org]]
+
+* Home [[https://hledger.org]]
 hledger is a plain text accounting tool built with Haskell. It embraces
 the LEDGER text format, which tracks cash flow using the double entry
 method.
 
 * 10 minute quick start [[https://hledger.org/10-minute-quick-start.html]]
-:PROPERTIES:
-:CUSTOM_ID: minute-quick-start-httpshledger.org10-minute-quick-start.html
-:END:
 ** Set up a journal
-:PROPERTIES:
-:CUSTOM_ID: set-up-a-journal
-:END:
 By default, hledger uses your =.hledger.journal= file in your home
 directory. This can be changed in your shellrc file or with a symlink.
 
 ** Enter transactions
-:PROPERTIES:
-:CUSTOM_ID: enter-transactions
-:END:
 A basic ledger looks like this example from the documentation:
 
 #+begin_example
@@ -47,12 +38,9 @@ Per the double entry accounting method, every ledger entry must be a
 zero sum. You must list both the paying and receiving accounts.
 
 ** Import transactions
-:PROPERTIES:
-:CUSTOM_ID: import-transactions
-:END:
-Transactions can be imported via CSVs. In order to do so, you need a CSV
-rules file with the same name as the file you want to import. Notably,
-this feature seems to be optimized for scripting with a MAKEFILE over
-one-time imports. Imports can be re-run from the same file, as hledger
-keeps track of previously imported transactions in a
+Transactions can be imported via CSVs. In order to do so, you need a
+CSV rules file with the same name as the file you want to
+import. Notably, this feature seems to be optimized for scripting with
+a MAKEFILE over one-time imports. Imports can be re-run from the same
+file, as hledger keeps track of previously imported transactions in a
 =.latest.yourfile.csv=.

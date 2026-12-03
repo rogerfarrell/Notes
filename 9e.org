@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       2102CB74-F188-442A-95E7-0CE5B0B9874B
+:END:
+#+title: 9e Theology
+
+- [[file:2b.org][2b Christ's incarnation restores cosmic communion]]
+- [[file:9e1.org][9e1 How Christians die for the sin of the world]]

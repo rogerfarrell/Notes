@@ -1,24 +1,24 @@
 :PROPERTIES:
 :ID:       A35C4A80-CAE0-4A11-8E0E-8DDB0AEEBD5A
 :END:
-#+title: 5c Software
+#+TITLE: 5c Software
 
-- [[file:decentralized-message-protocol-idea.org]]
-- [[file:emacs.org]]
-- [[file:foss-compliments-functional-configuration.org]]
-- [[file:internalized-vs-externalized-config.org]]
-- [[file:what-is-a-makefile.org]]
-- [[file:why-clis-are-better-for-humans.org]]
-- [[file:vim.org]]
+- [[file:3d.org][3d Vim]]
+- [[file:4.org][4 Emacs]]
+- [[file:5c1.org][5c1 Decentralized message protocol idea]]
+- [[file:5c2.org][5c2 FOSS compliments functional configuration]]
+- [[file:5c3.org][5c3 Internalized vs externalized config]]
+- [[file:5c4.org][5c4 What is a Makefile?]]
+- [[file:5c5.org][5c5 Why CLIs are better for humans]]
 
---------------
+-----
 
-- [[file:references/emacs-reference.org]]
-- [[file:references/find-bleed-info-in-adobe-acrobat.org]]
-- [[file:references/google-docs-shortcuts.org]]
-- [[file:references/guide-markdown-to-indesign-workflow.org]]
-- [[file:references/guide-docsflow-and-share-for-review.org]]
-- [[file:references/indesign-book-layout-checklist.org]]
-- [[file:references/guide-indesign-bullets-for-arbitrary-prefix-strings.org]]
-- [[file:references/indesign-grep-snippets.org]]
-- [[file:references/the-lisp-machine-and-gnu.org]]
+- [[id:302D4E6D-5C91-4F99-BA5D-3546051678C6][Emacs reference]]
+- [[id:A189E39F-30BB-4985-9180-D29CCDCFF177][Find bleed info in Adobe Acrobat]]
+- [[id:D4B10F1C-D6AC-47A9-9C04-567B38706F19][Google Docs shortcuts]]
+- [[id:AE6B6B75-4700-475C-B7EC-B7284338D0D2][Guide: Markdown-to-InDesign workflow]]
+- [[id:FAF54D94-4346-42BD-816B-0C6AC83E12A1][Guide: Docsflow and Share for Review]]
+- [[id:8205A664-FE0C-4065-96F8-D2E0244ECAB6][Indesign book layout checklist]]
+- [[id:2B9292FE-C010-4DC3-A566-EDC77FFD1580][Guide: InDesign bullets for arbitrary prefix strings]]
+- [[id:6687385C-B192-42F0-8120-D48B61A4ED70][InDesign GREP snippets]]
+- [[id:18F7E6DD-1396-46BE-9EAF-B67BB0FB7AB5][The LISP machine and GNU]]

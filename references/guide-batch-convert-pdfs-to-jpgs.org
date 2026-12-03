@@ -1,4 +1,7 @@
-#+title: Guide: Batch convert PDFs to JPGs
+:PROPERTIES:
+:ID:       3B858E91-19DF-4AC4-8B5A-ACB6B0CEE4B2
+:END:
+#+title: Guide: batch convert PDFs to JPGs
 #+author: Roger Farrell
 
 A frequent chore I am called upon to perform is generating JPGs of

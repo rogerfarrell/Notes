@@ -1,3 +1,6 @@
+:PROPERTIES:
+:ID:       E053B3AD-7FEE-428A-82B5-6BA67349E614
+:END:
 #+title: Vim mnemonics
 
 | command | mnemonic          | notes                                                              |

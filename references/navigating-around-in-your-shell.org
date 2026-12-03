@@ -1,6 +1,9 @@
+:PROPERTIES:
+:ID:       C5EEACBA-38AA-4758-97FF-10821804DDDF
+:END:
 #+title: Navigating around in your shell
-
 #+author: [[https://blog.meain.io/2023/navigating-around-in-shell/]]
+
 The author shares many useful tips for navigating shell environments.
 Most of them were built-in. The following were particularly relevant to
 my interests.

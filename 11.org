@@ -3,4 +3,4 @@
 :END:
 #+title: 11 History
 
-- [[id:1BF535DA-B268-4535-94A2-30B9DA9937D2][The purpose of history]]
+- [[file:11a.org][11a The purpose of history]]
