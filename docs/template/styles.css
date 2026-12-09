@@ -1,6 +1,8 @@
 @font-face {
     font-family: "Monaspace Xenon";
     src: url("fonts/monaspace-xenon-var.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
 }
 
 :root
