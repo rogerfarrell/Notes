@@ -41,7 +41,7 @@ a[href^="http"]:not([href^="https://rogerfarrell.net"]):after {
     vertical-align: super;
 }
 
-pre {
+code, pre {
     font-family: "Monaspace Xenon", serif;
 }
 
