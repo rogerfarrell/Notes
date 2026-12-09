@@ -34,3 +34,4 @@ about, check out my learning log: [[id:D67C462D-80C3-474E-A79B-075762F2403E][Lea
 - [[file:9.org][9 Religion]]
 - [[file:10.org][10 Education]]
 - [[file:11.org][11 History]]
+- [[file:12.org][12 Beginning and ending are related to principle and purpose]]
