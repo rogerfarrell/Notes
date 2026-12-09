@@ -1,0 +1,36 @@
+* Test shorthand
+
+** Relationship definitions
+#+begin_example
+--->        plain
+-=->        equality/identity
+-!->        inequality
+->->        general to specific
+-<->        specific to general
+-:tag:->    tagged (ideally a single word)
+---[...]--> annotated (ideally a complete descriptive sentence)
+#+end_example
+
+** CVT example
+#+begin_example
+CVT ---[ eCVTs adjust torque/speed electrically rather than mechanically. ]--> eCVT
+->-> Toyota Synergy drive system -<-> parallel hybrid drive
+---[ Parallel drive makes the Atkinson stroke practical. ]--> Atkinson modified engine stroke
+---[ Atkinson modified accomplishes Atkinson’s original goal by opening the intake during compression. ]--> Atkinson engine stroke
+#+end_example
+
+#+begin_example
+     CVT
+-—-[
+eCVTs adjust torque/speed electrically rather than mechanically.
+]--> eCVT
+->-> Toyota Synergy drive system
+-<-> parallel hybrid drive
+---[
+Parallel drive makes the Atkinson stroke practical.
+]--> Atkinson modified engine
+     stroke
+---[
+Atkinson modified accomplishes Atkinson’s original goal by opening the intake during compression.
+]--> Atkinson engine stroke
+#+end_example

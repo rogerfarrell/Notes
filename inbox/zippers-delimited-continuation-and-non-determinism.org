@@ -1,0 +1,9 @@
+Zippers are comonadic patterns for cursor-based manipulation of
+data. They are more efficient for grouped manipulations with close
+proximity.
+
+Typically, zippers are implemented as data types, but it is also
+possible to generalize all implementations via delimited continuation.
+
+Delimited continuation is the pattern underlying non-deterministic
+algorithms.

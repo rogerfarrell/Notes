@@ -1,7 +1,17 @@
+@font-face {
+    font-family: "Monaspace Xenon";
+    src: url("fonts/monaspace-xenon-var.woff2") format("woff2");
+}
+
 :root
 {
     --color-txt:    color-mix(in srgb, CanvasText, Canvas 40%);
     --color-accent: color-mix(in srgb, CanvasText, Canvas 80%);
+
+    font-family: "Monaspace Xenon", serif;
+    font-feature-settings: "calt", "ss01", "ss02", "ss03", "ss04", "ss05",
+                           "ss06", "ss07", "ss08", "ss09", "ss10", "liga";
+    font-weight: 200;
 }
 
 html {
@@ -29,6 +39,10 @@ a[href^="http"]:not([href^="https://rogerfarrell.net"]):after {
     font-size: 0.8em;
     line-height: 0.8em;
     vertical-align: super;
+}
+
+pre {
+    font-family: "Monaspace Xenon", serif;
 }
 
 th {

@@ -5,6 +5,21 @@
 #+STARTUP: overview
 #+OPTIONS: toc:nil num:nil prop:Cite
 #+COLUMNS: %TIMESTAMP_IA(time) %125ITEM(entry) %75Cite(citation)
+* ECC calculus class
+:PROPERTIES:
+:Cite: [[https://youtube.com/playlist?list=PLY9qztUxECbFeuYKYn-8MJeKvGqXYlod_&si=MOgg9Zix8G6aRccD]]
+:END:
+[2026-12-03]
+* Zippers are the go-to functional method for efficient navigation of trees.
+:PROPERTIES:
+:Cite: [[https://donsbot.com/2007/05/17/roll-your-own-window-manager-tracking-focus-with-a-zipper/]]
+:END:
+[2026-12-03]
+* Some great info on data structures in Guile Scheme.
+:PROPERTIES:
+:Cite: [[https://codeberg.org/ttz/guile-trees]]
+:END:
+[2026-12-03]
 * ID-based zettelkasten via a minimal vanilla org-mode config
 :PROPERTIES:
 :Cite: [[https://github.com/egh/org-mode-zettelkasten]]
